@@ -1,17 +1,5 @@
 [
   {
-    "date": "2025-10-31",
-    "nav": 1.6254,
-    "price": null,
-    "benchmarkPrice": null
-  },
-  {
-    "date": "2025-11-03",
-    "nav": 1.6306,
-    "price": null,
-    "benchmarkPrice": null
-  },
-  {
     "date": "2025-11-04",
     "nav": 1.6086,
     "price": null,
@@ -1556,6 +1544,18 @@
   {
     "date": "2026-11-25",
     "nav": 1.2779,
+    "price": null,
+    "benchmarkPrice": null
+  },
+  {
+    "date": "2026-11-26",
+    "nav": 1.2699,
+    "price": null,
+    "benchmarkPrice": null
+  },
+  {
+    "date": "2026-11-27",
+    "nav": 1.3832,
     "price": null,
     "benchmarkPrice": null
   }
