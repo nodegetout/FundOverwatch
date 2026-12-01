@@ -1,13 +1,13 @@
 {
   "modelVersion": "cn-baseline-v1",
-  "updatedAt": "2026-11-26T22:30:00+08:00",
-  "trainingCutoff": "2026-11-25",
-  "sampleCount": 183,
-  "bias": -0.0036525730273061175,
-  "scale": 1.2447158597509214,
-  "directionAccuracy": 0.75,
-  "mae": 0.01187734432017109,
-  "rmse": 0.020782186368525475,
+  "updatedAt": "2026-12-01T22:30:00+08:00",
+  "trainingCutoff": "2026-11-30",
+  "sampleCount": 191,
+  "bias": -0.002267959811514478,
+  "scale": 1.2571630183484306,
+  "directionAccuracy": 0.5,
+  "mae": 0.01714732426202238,
+  "rmse": 0.02405012237196242,
   "appliedEvaluationKeys": [
     "cn-001595:2026-10-08:cn-baseline-v1",
     "cn-002983:2026-10-08:cn-baseline-v1",
@@ -191,6 +191,14 @@
     "cn-018736:2026-11-25:cn-baseline-v1",
     "cn-018993:2026-11-25:cn-baseline-v1",
     "cn-025852:2026-11-25:cn-baseline-v1",
-    "cn-161723:2026-11-25:cn-baseline-v1"
+    "cn-161723:2026-11-25:cn-baseline-v1",
+    "cn-001595:2026-11-30:cn-baseline-v1",
+    "cn-002983:2026-11-30:cn-baseline-v1",
+    "cn-005051:2026-11-30:cn-baseline-v1",
+    "cn-017641:2026-11-25:cn-baseline-v1",
+    "cn-018736:2026-11-30:cn-baseline-v1",
+    "cn-018993:2026-11-30:cn-baseline-v1",
+    "cn-025852:2026-11-30:cn-baseline-v1",
+    "cn-161723:2026-11-30:cn-baseline-v1"
   ]
 }

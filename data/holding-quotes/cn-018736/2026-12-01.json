@@ -1,6 +1,6 @@
 {
   "fundId": "cn-018736",
-  "collectedAt": "2026-12-01T10:30:00+08:00",
+  "collectedAt": "2026-12-01T22:30:00+08:00",
   "quotes": [
     {
       "assetKey": "bond:212680034",
@@ -174,19 +174,23 @@
     },
     {
       "assetKey": "stock:002916",
-      "status": "available",
-      "dayChange": 0.0007,
-      "asOf": "2026-12-01T02:45:09.000Z",
+      "status": "unavailable",
+      "dayChange": null,
+      "asOf": null,
       "source": "eastmoney-push2-v1",
-      "warnings": []
+      "warnings": [
+        "Eastmoney request failed after 3 attempts"
+      ]
     },
     {
       "assetKey": "stock:00981",
-      "status": "available",
-      "dayChange": -0.0108,
-      "asOf": "2026-12-01T02:45:12.000Z",
+      "status": "unavailable",
+      "dayChange": null,
+      "asOf": null,
       "source": "eastmoney-push2-v1",
-      "warnings": []
+      "warnings": [
+        "Eastmoney request failed after 3 attempts"
+      ]
     },
     {
       "assetKey": "stock:300308",
