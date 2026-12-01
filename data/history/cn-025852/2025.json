@@ -8,13 +8,14 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "partial",
+      "status": "stale",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-11-30T10:30:00+08:00",
+      "collectedAt": "2026-12-01T10:30:00+08:00",
       "warnings": [
-        "日终单位净值，不是盘中估值或交易价格。"
+        "日终单位净值，不是盘中估值或交易价格。",
+        "最近已公布净值日期为 2026-11-30。"
       ],
       "missingFields": [
         "price",
@@ -31,13 +32,14 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "partial",
+      "status": "stale",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-11-30T10:30:00+08:00",
+      "collectedAt": "2026-12-01T10:30:00+08:00",
       "warnings": [
-        "日终单位净值，不是盘中估值或交易价格。"
+        "日终单位净值，不是盘中估值或交易价格。",
+        "最近已公布净值日期为 2026-11-30。"
       ],
       "missingFields": [
         "price",
@@ -54,13 +56,14 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "partial",
+      "status": "stale",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-11-30T10:30:00+08:00",
+      "collectedAt": "2026-12-01T10:30:00+08:00",
       "warnings": [
-        "日终单位净值，不是盘中估值或交易价格。"
+        "日终单位净值，不是盘中估值或交易价格。",
+        "最近已公布净值日期为 2026-11-30。"
       ],
       "missingFields": [
         "price",
@@ -77,13 +80,14 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "partial",
+      "status": "stale",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-11-30T10:30:00+08:00",
+      "collectedAt": "2026-12-01T10:30:00+08:00",
       "warnings": [
-        "日终单位净值，不是盘中估值或交易价格。"
+        "日终单位净值，不是盘中估值或交易价格。",
+        "最近已公布净值日期为 2026-11-30。"
       ],
       "missingFields": [
         "price",

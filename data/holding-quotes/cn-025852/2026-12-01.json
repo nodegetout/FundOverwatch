@@ -1,0 +1,88 @@
+{
+  "fundId": "cn-025852",
+  "collectedAt": "2026-12-01T10:30:00+08:00",
+  "quotes": [
+    {
+      "assetKey": "stock:00005",
+      "status": "available",
+      "dayChange": -0.0069,
+      "asOf": "2026-12-01T02:43:19.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": []
+    },
+    {
+      "assetKey": "stock:00700",
+      "status": "available",
+      "dayChange": -0.0284,
+      "asOf": "2026-12-01T02:43:17.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": []
+    },
+    {
+      "assetKey": "stock:00939",
+      "status": "available",
+      "dayChange": 0.0147,
+      "asOf": "2026-12-01T02:43:20.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": []
+    },
+    {
+      "assetKey": "stock:00941",
+      "status": "available",
+      "dayChange": 0.0084,
+      "asOf": "2026-12-01T02:43:06.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": []
+    },
+    {
+      "assetKey": "stock:00992",
+      "status": "available",
+      "dayChange": -0.0194,
+      "asOf": "2026-12-01T02:43:18.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": []
+    },
+    {
+      "assetKey": "stock:01070",
+      "status": "available",
+      "dayChange": 0.0007,
+      "asOf": "2026-12-01T02:42:35.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": []
+    },
+    {
+      "assetKey": "stock:01398",
+      "status": "available",
+      "dayChange": 0.0137,
+      "asOf": "2026-12-01T02:43:11.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": []
+    },
+    {
+      "assetKey": "stock:02315",
+      "status": "available",
+      "dayChange": -0.0238,
+      "asOf": "2026-12-01T02:43:07.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": []
+    },
+    {
+      "assetKey": "stock:02888",
+      "status": "available",
+      "dayChange": -0.0196,
+      "asOf": "2026-12-01T02:42:24.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": []
+    },
+    {
+      "assetKey": "stock:09988",
+      "status": "unavailable",
+      "dayChange": null,
+      "asOf": null,
+      "source": "eastmoney-push2-v1",
+      "warnings": [
+        "Eastmoney request failed after 3 attempts"
+      ]
+    }
+  ]
+}
