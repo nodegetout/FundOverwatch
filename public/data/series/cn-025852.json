@@ -1336,5 +1336,11 @@
     "nav": 0.7857,
     "price": null,
     "benchmarkPrice": null
+  },
+  {
+    "date": "2026-12-01",
+    "nav": 0.7833,
+    "price": null,
+    "benchmarkPrice": null
   }
 ]
