@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T10:30:00+08:00",
-  "asOf": "2026-12-01",
+  "generatedAt": "2026-12-03T10:30:00+08:00",
+  "asOf": "2026-12-02",
   "phase": "morning",
   "dataStatus": "partial",
   "dataMode": "real",
@@ -21,8 +21,8 @@
       },
       "latestQuote": {
         "fundId": "cn-025852",
-        "date": "2026-12-01",
-        "nav": 0.7833,
+        "date": "2026-12-02",
+        "nav": 0.7788,
         "price": null,
         "benchmarkPrice": null,
         "currency": "CNY",
@@ -32,10 +32,10 @@
           "source": "eastmoney-fund-v2",
           "dataMode": "real",
           "isSimulated": false,
-          "collectedAt": "2026-12-02T10:30:00+08:00",
+          "collectedAt": "2026-12-03T10:30:00+08:00",
           "warnings": [
             "日终单位净值，不是盘中估值或交易价格。",
-            "最近已公布净值日期为 2026-12-01。"
+            "最近已公布净值日期为 2026-12-02。"
           ],
           "missingFields": [
             "price",
@@ -45,24 +45,24 @@
       },
       "analytics": {
         "fundId": "cn-025852",
-        "asOf": "2026-12-01",
-        "nav": 0.7833,
+        "asOf": "2026-12-02",
+        "nav": 0.7788,
         "price": null,
         "returns": {
-          "day": -0.0030546009927452378,
-          "week": 0.016216917488323768,
-          "month": -0.032604668395702086,
+          "day": -0.005744925315970817,
+          "week": 0.019772161843655933,
+          "month": -0.036377134372679976,
           "year": null
         },
-        "annualizedVolatility": 0.1815617908360835,
+        "annualizedVolatility": 0.18122327715080097,
         "maxDrawdown": -0.2935898621774118,
         "movingAverages": {
-          "day20": 0.8025800000000001,
-          "day60": 0.8485066666666666
+          "day20": 0.80038,
+          "day60": 0.84637
         },
         "benchmarkReturn": null,
         "excessReturn": null,
-        "observations": 224
+        "observations": 225
       },
       "holdings": {
         "fundId": "cn-025852",
@@ -328,7 +328,7 @@
           "source": "eastmoney-position-v1",
           "dataMode": "real",
           "isSimulated": false,
-          "collectedAt": "2026-12-02T10:30:00+08:00",
+          "collectedAt": "2026-12-03T10:30:00+08:00",
           "warnings": [
             "定期报告持仓，非实时仓位；权重为占基金净值比例。",
             "地域未由源数据可靠披露，因此不做推断。"
@@ -340,113 +340,99 @@
       },
       "holdingQuotes": {
         "fundId": "cn-025852",
-        "collectedAt": "2026-12-02T10:30:00+08:00",
+        "collectedAt": "2026-12-03T10:30:00+08:00",
         "quotes": [
           {
             "assetKey": "stock:00005",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": 0.0099,
+            "asOf": "2026-12-03T02:45:05.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:00700",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.0133,
+            "asOf": "2026-12-03T02:45:13.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:00939",
             "status": "available",
-            "dayChange": -0.0048,
-            "asOf": "2026-12-02T02:43:50.000Z",
+            "dayChange": -0.0132,
+            "asOf": "2026-12-03T02:45:13.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:00941",
             "status": "available",
-            "dayChange": -0.007,
-            "asOf": "2026-12-02T02:43:06.000Z",
+            "dayChange": -0.0058,
+            "asOf": "2026-12-03T02:45:11.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:00992",
             "status": "available",
-            "dayChange": -0.0059,
-            "asOf": "2026-12-02T02:43:42.000Z",
+            "dayChange": 0.008,
+            "asOf": "2026-12-03T02:45:11.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:01070",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": 0.0124,
+            "asOf": "2026-12-03T02:44:41.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:01398",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.009,
+            "asOf": "2026-12-03T02:45:09.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:02315",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": 0.0243,
+            "asOf": "2026-12-03T02:45:12.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:02888",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": 0.0257,
+            "asOf": "2026-12-03T02:44:49.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:09988",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.015,
+            "asOf": "2026-12-03T02:45:13.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           }
         ]
       },
       "prediction": {
-        "predictionKey": "cn-025852:2026-12-02:cn-baseline-v1",
+        "predictionKey": "cn-025852:2026-12-03:cn-baseline-v1",
         "fundId": "cn-025852",
-        "predictionDate": "2026-12-02",
-        "targetTradeDate": "2026-12-02",
-        "predictedReturn": -0.0020328836456016577,
+        "predictionDate": "2026-12-03",
+        "targetTradeDate": "2026-12-03",
+        "predictedReturn": -0.001858576292548407,
         "direction": "down",
-        "confidence": 0.187482662094186,
-        "featureTimestamp": "2026-12-02T10:30:00+08:00",
+        "confidence": 0.18709436352689734,
+        "featureTimestamp": "2026-12-03T10:30:00+08:00",
         "holdingsReportDate": "2026-09-30",
         "featureCoverage": 0,
         "modelVersion": "cn-baseline-v1",
@@ -462,8 +448,8 @@
           },
           {
             "feature": "nav-momentum",
-            "value": 0.003254596041211344,
-            "contribution": 0.0006509192082422688,
+            "value": 0.003947852804690765,
+            "contribution": 0.0007895705609381531,
             "note": "仅使用预测日前已经披露的最近净值"
           },
           {
@@ -481,8 +467,8 @@
       },
       "predictionAvailability": {
         "status": "available",
-        "date": "2026-12-02",
-        "reason": "2026-12-02 上午预测已生成。"
+        "date": "2026-12-03",
+        "reason": "2026-12-03 上午预测已生成。"
       },
       "evaluation": null,
       "rollingMetrics": {
@@ -509,8 +495,8 @@
       },
       "latestQuote": {
         "fundId": "cn-002983",
-        "date": "2026-12-01",
-        "nav": 1.4166,
+        "date": "2026-12-02",
+        "nav": 1.4416,
         "price": null,
         "benchmarkPrice": null,
         "currency": "CNY",
@@ -520,10 +506,10 @@
           "source": "eastmoney-fund-v2",
           "dataMode": "real",
           "isSimulated": false,
-          "collectedAt": "2026-12-02T10:30:00+08:00",
+          "collectedAt": "2026-12-03T10:30:00+08:00",
           "warnings": [
             "日终单位净值，不是盘中估值或交易价格。",
-            "最近已公布净值日期为 2026-12-01。",
+            "最近已公布净值日期为 2026-12-02。",
             "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
           ],
           "missingFields": [
@@ -534,20 +520,20 @@
       },
       "analytics": {
         "fundId": "cn-002983",
-        "asOf": "2026-12-01",
-        "nav": 1.4166,
+        "asOf": "2026-12-02",
+        "nav": 1.4416,
         "price": null,
         "returns": {
-          "day": -0.013715797535333696,
-          "week": 0.057164179104477686,
-          "month": -0.02518579686209743,
-          "year": -0.11517801374141157
+          "day": 0.017647889312438103,
+          "week": 0.1281007903591831,
+          "month": -0.030270415713709142,
+          "year": -0.09492717227523861
         },
-        "annualizedVolatility": 0.35039558609730354,
+        "annualizedVolatility": 0.3508419492155276,
         "maxDrawdown": -0.38595812581596634,
         "movingAverages": {
-          "day20": 1.4283149999999998,
-          "day60": 1.5846233333333342
+          "day20": 1.4240549999999996,
+          "day60": 1.5798833333333342
         },
         "benchmarkReturn": null,
         "excessReturn": null,
@@ -779,7 +765,7 @@
           "source": "eastmoney-position-v1",
           "dataMode": "real",
           "isSimulated": false,
-          "collectedAt": "2026-12-02T10:30:00+08:00",
+          "collectedAt": "2026-12-03T10:30:00+08:00",
           "warnings": [
             "定期报告持仓，非实时仓位；权重为占基金净值比例。",
             "地域未由源数据可靠披露，因此不做推断。"
@@ -791,103 +777,99 @@
       },
       "holdingQuotes": {
         "fundId": "cn-002983",
-        "collectedAt": "2026-12-02T10:30:00+08:00",
+        "collectedAt": "2026-12-03T10:30:00+08:00",
         "quotes": [
           {
             "assetKey": "stock:000738",
             "status": "available",
-            "dayChange": -0.0019,
-            "asOf": "2026-12-02T02:44:21.000Z",
+            "dayChange": 0.0135,
+            "asOf": "2026-12-03T02:45:24.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:000801",
             "status": "available",
-            "dayChange": 0.0137,
-            "asOf": "2026-12-02T02:44:21.000Z",
+            "dayChange": 0.0421,
+            "asOf": "2026-12-03T02:45:24.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:002025",
             "status": "available",
-            "dayChange": 0.0441,
-            "asOf": "2026-12-02T02:44:21.000Z",
+            "dayChange": -0.0081,
+            "asOf": "2026-12-03T02:45:21.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:300855",
             "status": "available",
-            "dayChange": -0.0029,
-            "asOf": "2026-12-02T02:44:21.000Z",
+            "dayChange": 0.0219,
+            "asOf": "2026-12-03T02:45:21.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:301571",
             "status": "available",
-            "dayChange": 0.0005,
-            "asOf": "2026-12-02T02:44:21.000Z",
+            "dayChange": 0.0269,
+            "asOf": "2026-12-03T02:45:21.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:603268",
             "status": "available",
-            "dayChange": -0.0071,
-            "asOf": "2026-12-02T02:44:23.000Z",
+            "dayChange": -0.0191,
+            "asOf": "2026-12-03T02:45:22.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:605123",
             "status": "available",
-            "dayChange": 0.036,
-            "asOf": "2026-12-02T02:44:23.000Z",
+            "dayChange": 0.009,
+            "asOf": "2026-12-03T02:45:18.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:688002",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": 0.0099,
+            "asOf": "2026-12-03T02:45:23.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:688231",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": 0.0022,
+            "asOf": "2026-12-03T02:45:21.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:688239",
             "status": "available",
-            "dayChange": 0.0167,
-            "asOf": "2026-12-02T02:44:22.000Z",
+            "dayChange": -0.0018,
+            "asOf": "2026-12-03T02:45:21.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           }
         ]
       },
       "prediction": {
-        "predictionKey": "cn-002983:2026-12-02:cn-baseline-v1",
+        "predictionKey": "cn-002983:2026-12-03:cn-baseline-v1",
         "fundId": "cn-002983",
-        "predictionDate": "2026-12-02",
-        "targetTradeDate": "2026-12-02",
-        "predictedReturn": 0.00023084121715748453,
-        "direction": "flat",
-        "confidence": 0.14718921858548423,
-        "featureTimestamp": "2026-12-02T10:30:00+08:00",
+        "predictionDate": "2026-12-03",
+        "targetTradeDate": "2026-12-03",
+        "predictedReturn": 0.003448734659707115,
+        "direction": "up",
+        "confidence": 0.13685368285532334,
+        "featureTimestamp": "2026-12-03T10:30:00+08:00",
         "holdingsReportDate": "2026-09-30",
         "featureCoverage": 0,
         "modelVersion": "cn-baseline-v1",
@@ -903,8 +885,8 @@
           },
           {
             "feature": "nav-momentum",
-            "value": 0.012257902810977207,
-            "contribution": 0.0024515805621954413,
+            "value": 0.02505613738988275,
+            "contribution": 0.005011227477976551,
             "note": "仅使用预测日前已经披露的最近净值"
           },
           {
@@ -921,8 +903,8 @@
       },
       "predictionAvailability": {
         "status": "available",
-        "date": "2026-12-02",
-        "reason": "2026-12-02 上午预测已生成。"
+        "date": "2026-12-03",
+        "reason": "2026-12-03 上午预测已生成。"
       },
       "evaluation": null,
       "rollingMetrics": {
@@ -949,8 +931,8 @@
       },
       "latestQuote": {
         "fundId": "cn-005051",
-        "date": "2026-12-01",
-        "nav": 1.2531,
+        "date": "2026-12-02",
+        "nav": 1.245,
         "price": null,
         "benchmarkPrice": null,
         "currency": "CNY",
@@ -960,10 +942,10 @@
           "source": "eastmoney-fund-v2",
           "dataMode": "real",
           "isSimulated": false,
-          "collectedAt": "2026-12-02T10:30:00+08:00",
+          "collectedAt": "2026-12-03T10:30:00+08:00",
           "warnings": [
             "日终单位净值，不是盘中估值或交易价格。",
-            "最近已公布净值日期为 2026-12-01。"
+            "最近已公布净值日期为 2026-12-02。"
           ],
           "missingFields": [
             "price",
@@ -973,20 +955,20 @@
       },
       "analytics": {
         "fundId": "cn-005051",
-        "asOf": "2026-12-01",
-        "nav": 1.2531,
+        "asOf": "2026-12-02",
+        "nav": 1.245,
         "price": null,
         "returns": {
-          "day": 0.008937198067632934,
-          "week": 0.016713995943204996,
-          "month": 0.004167000560942435,
-          "year": -0.04079914268217999
+          "day": -0.0064639693559971345,
+          "week": 0.01524912337927109,
+          "month": 0.00008032773716770691,
+          "year": -0.055745164960182
         },
-        "annualizedVolatility": 0.11730824314150784,
+        "annualizedVolatility": 0.11739895346263914,
         "maxDrawdown": -0.15697420201136858,
         "movingAverages": {
-          "day20": 1.2607049999999997,
-          "day60": 1.250556666666667
+          "day20": 1.25967,
+          "day60": 1.2502483333333338
         },
         "benchmarkReturn": null,
         "excessReturn": null,
@@ -1274,7 +1256,7 @@
           "source": "eastmoney-position-v1",
           "dataMode": "real",
           "isSimulated": false,
-          "collectedAt": "2026-12-02T10:30:00+08:00",
+          "collectedAt": "2026-12-03T10:30:00+08:00",
           "warnings": [
             "定期报告持仓，非实时仓位；权重为占基金净值比例。",
             "地域未由源数据可靠披露，因此不做推断。"
@@ -1286,117 +1268,99 @@
       },
       "holdingQuotes": {
         "fundId": "cn-005051",
-        "collectedAt": "2026-12-02T10:30:00+08:00",
+        "collectedAt": "2026-12-03T10:30:00+08:00",
         "quotes": [
           {
             "assetKey": "stock:00144",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.0093,
+            "asOf": "2026-12-03T02:41:33.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:00293",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": 0.0021,
+            "asOf": "2026-12-03T02:45:29.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:00384",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.001,
+            "asOf": "2026-12-03T02:45:29.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:00728",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.0034,
+            "asOf": "2026-12-03T02:45:29.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:00836",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.0114,
+            "asOf": "2026-12-03T02:45:31.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:00902",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.0067,
+            "asOf": "2026-12-03T02:45:01.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:00941",
             "status": "available",
-            "dayChange": -0.007,
-            "asOf": "2026-12-02T02:43:06.000Z",
+            "dayChange": -0.0058,
+            "asOf": "2026-12-03T02:45:11.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:01997",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.0006,
+            "asOf": "2026-12-03T02:45:32.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:02688",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.0188,
+            "asOf": "2026-12-03T02:44:56.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:03360",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": 0.0028,
+            "asOf": "2026-12-03T02:44:40.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           }
         ]
       },
       "prediction": {
-        "predictionKey": "cn-005051:2026-12-02:cn-baseline-v1",
+        "predictionKey": "cn-005051:2026-12-03:cn-baseline-v1",
         "fundId": "cn-005051",
-        "predictionDate": "2026-12-02",
-        "targetTradeDate": "2026-12-02",
-        "predictedReturn": -0.0020107738346918373,
+        "predictionDate": "2026-12-03",
+        "targetTradeDate": "2026-12-03",
+        "predictedReturn": -0.002082861744222207,
         "direction": "down",
-        "confidence": 0.19554917394201218,
-        "featureTimestamp": "2026-12-02T10:30:00+08:00",
+        "confidence": 0.1952727200518885,
+        "featureTimestamp": "2026-12-03T10:30:00+08:00",
         "holdingsReportDate": "2026-09-30",
         "featureCoverage": 0,
         "modelVersion": "cn-baseline-v1",
@@ -1412,8 +1376,8 @@
           },
           {
             "feature": "nav-momentum",
-            "value": 0.003342531378900748,
-            "contribution": 0.0006685062757801497,
+            "value": 0.00305582270039908,
+            "contribution": 0.000611164540079816,
             "note": "仅使用预测日前已经披露的最近净值"
           },
           {
@@ -1430,8 +1394,8 @@
       },
       "predictionAvailability": {
         "status": "available",
-        "date": "2026-12-02",
-        "reason": "2026-12-02 上午预测已生成。"
+        "date": "2026-12-03",
+        "reason": "2026-12-03 上午预测已生成。"
       },
       "evaluation": null,
       "rollingMetrics": {
@@ -1458,8 +1422,8 @@
       },
       "latestQuote": {
         "fundId": "cn-018736",
-        "date": "2026-12-01",
-        "nav": 1.1233,
+        "date": "2026-12-02",
+        "nav": 1.1242,
         "price": null,
         "benchmarkPrice": null,
         "currency": "CNY",
@@ -1469,10 +1433,10 @@
           "source": "eastmoney-fund-v2",
           "dataMode": "real",
           "isSimulated": false,
-          "collectedAt": "2026-12-02T10:30:00+08:00",
+          "collectedAt": "2026-12-03T10:30:00+08:00",
           "warnings": [
             "日终单位净值，不是盘中估值或交易价格。",
-            "最近已公布净值日期为 2026-12-01。"
+            "最近已公布净值日期为 2026-12-02。"
           ],
           "missingFields": [
             "price",
@@ -1482,20 +1446,20 @@
       },
       "analytics": {
         "fundId": "cn-018736",
-        "asOf": "2026-12-01",
-        "nav": 1.1233,
+        "asOf": "2026-12-02",
+        "nav": 1.1242,
         "price": null,
         "returns": {
-          "day": 0.0002671415850399317,
-          "week": 0.0018729932215484357,
-          "month": -0.005313025768174939,
-          "year": 0.010071036777268061
+          "day": 0.0008012107184189876,
+          "week": 0.005455683749217455,
+          "month": -0.0035454706612302322,
+          "year": 0.011881188118811892
         },
-        "annualizedVolatility": 0.029294186630902053,
+        "annualizedVolatility": 0.029289464966264462,
         "maxDrawdown": -0.038792361947359466,
         "movingAverages": {
-          "day20": 1.1249550000000001,
-          "day60": 1.1374883333333332
+          "day20": 1.1245549999999997,
+          "day60": 1.13705
         },
         "benchmarkReturn": null,
         "excessReturn": null,
@@ -2022,7 +1986,7 @@
           "source": "eastmoney-position-v1",
           "dataMode": "real",
           "isSimulated": false,
-          "collectedAt": "2026-12-02T10:30:00+08:00",
+          "collectedAt": "2026-12-03T10:30:00+08:00",
           "warnings": [
             "定期报告持仓，非实时仓位；权重为占基金净值比例。",
             "地域未由源数据可靠披露，因此不做推断。"
@@ -2034,7 +1998,7 @@
       },
       "holdingQuotes": {
         "fundId": "cn-018736",
-        "collectedAt": "2026-12-02T10:30:00+08:00",
+        "collectedAt": "2026-12-03T10:30:00+08:00",
         "quotes": [
           {
             "assetKey": "bond:212680034",
@@ -2189,100 +2153,94 @@
           {
             "assetKey": "stock:002384",
             "status": "available",
-            "dayChange": 0.0092,
-            "asOf": "2026-12-02T02:45:21.000Z",
+            "dayChange": 0.0125,
+            "asOf": "2026-12-03T02:45:42.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:002436",
             "status": "available",
-            "dayChange": 0.0835,
-            "asOf": "2026-12-02T02:45:21.000Z",
+            "dayChange": 0.0399,
+            "asOf": "2026-12-03T02:45:42.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:002916",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.0339,
+            "asOf": "2026-12-03T02:45:42.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:00981",
             "status": "available",
-            "dayChange": 0.0066,
-            "asOf": "2026-12-02T02:45:23.000Z",
+            "dayChange": 0.0176,
+            "asOf": "2026-12-03T02:45:42.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:300308",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.0118,
+            "asOf": "2026-12-03T02:45:42.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:300502",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.0288,
+            "asOf": "2026-12-03T02:45:42.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:601138",
             "status": "available",
-            "dayChange": 0.0148,
-            "asOf": "2026-12-02T02:45:23.000Z",
+            "dayChange": -0.0191,
+            "asOf": "2026-12-03T02:45:41.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:601899",
             "status": "available",
-            "dayChange": -0.0299,
-            "asOf": "2026-12-02T02:45:21.000Z",
+            "dayChange": 0.0103,
+            "asOf": "2026-12-03T02:45:41.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:688256",
             "status": "available",
-            "dayChange": -0.0236,
-            "asOf": "2026-12-02T02:45:22.000Z",
+            "dayChange": -0.0456,
+            "asOf": "2026-12-03T02:45:40.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:688825",
             "status": "available",
-            "dayChange": 0.0127,
-            "asOf": "2026-12-02T02:45:24.000Z",
+            "dayChange": -0.0112,
+            "asOf": "2026-12-03T02:45:42.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           }
         ]
       },
       "prediction": {
-        "predictionKey": "cn-018736:2026-12-02:cn-baseline-v1",
+        "predictionKey": "cn-018736:2026-12-03:cn-baseline-v1",
         "fundId": "cn-018736",
-        "predictionDate": "2026-12-02",
-        "targetTradeDate": "2026-12-02",
-        "predictedReturn": -0.002756574963106352,
+        "predictionDate": "2026-12-03",
+        "targetTradeDate": "2026-12-03",
+        "predictedReturn": -0.0025772479262467377,
         "direction": "down",
-        "confidence": 0.20457755418635323,
-        "featureTimestamp": "2026-12-02T10:30:00+08:00",
+        "confidence": 0.20423716182653873,
+        "featureTimestamp": "2026-12-03T10:30:00+08:00",
         "holdingsReportDate": "2026-09-30",
         "featureCoverage": 0,
         "modelVersion": "cn-baseline-v1",
@@ -2298,8 +2256,8 @@
           },
           {
             "feature": "nav-momentum",
-            "value": 0.0003763244609057637,
-            "contribution": 0.00007526489218115274,
+            "value": 0.0010895455557133448,
+            "contribution": 0.00021790911114266898,
             "note": "仅使用预测日前已经披露的最近净值"
           },
           {
@@ -2317,8 +2275,8 @@
       },
       "predictionAvailability": {
         "status": "available",
-        "date": "2026-12-02",
-        "reason": "2026-12-02 上午预测已生成。"
+        "date": "2026-12-03",
+        "reason": "2026-12-03 上午预测已生成。"
       },
       "evaluation": null,
       "rollingMetrics": {
@@ -2345,8 +2303,8 @@
       },
       "latestQuote": {
         "fundId": "cn-001595",
-        "date": "2026-12-01",
-        "nav": 1.9267,
+        "date": "2026-12-02",
+        "nav": 1.9175,
         "price": null,
         "benchmarkPrice": null,
         "currency": "CNY",
@@ -2356,10 +2314,10 @@
           "source": "eastmoney-fund-v2",
           "dataMode": "real",
           "isSimulated": false,
-          "collectedAt": "2026-12-02T10:30:00+08:00",
+          "collectedAt": "2026-12-03T10:30:00+08:00",
           "warnings": [
             "日终单位净值，不是盘中估值或交易价格。",
-            "最近已公布净值日期为 2026-12-01。"
+            "最近已公布净值日期为 2026-12-02。"
           ],
           "missingFields": [
             "price",
@@ -2369,20 +2327,20 @@
       },
       "analytics": {
         "fundId": "cn-001595",
-        "asOf": "2026-12-01",
-        "nav": 1.9267,
+        "asOf": "2026-12-02",
+        "nav": 1.9175,
         "price": null,
         "returns": {
-          "day": 0.00422182841655383,
-          "week": -0.016136444875657352,
-          "month": 0.012773338940285983,
-          "year": 0.07486750348675031
+          "day": -0.004775003892666274,
+          "week": -0.02168367346938771,
+          "month": 0.016594210582122626,
+          "year": 0.06961566352429305
         },
-        "annualizedVolatility": 0.14317739284060096,
+        "annualizedVolatility": 0.14325694669947428,
         "maxDrawdown": -0.13210785670782355,
         "movingAverages": {
-          "day20": 1.9210699999999998,
-          "day60": 1.8549399999999994
+          "day20": 1.9237399999999998,
+          "day60": 1.8568966666666664
         },
         "benchmarkReturn": null,
         "excessReturn": null,
@@ -2563,7 +2521,7 @@
           "source": "eastmoney-position-v1",
           "dataMode": "real",
           "isSimulated": false,
-          "collectedAt": "2026-12-02T10:30:00+08:00",
+          "collectedAt": "2026-12-03T10:30:00+08:00",
           "warnings": [
             "定期报告持仓，非实时仓位；权重为占基金净值比例。",
             "地域未由源数据可靠披露，因此不做推断。"
@@ -2575,7 +2533,7 @@
       },
       "holdingQuotes": {
         "fundId": "cn-001595",
-        "collectedAt": "2026-12-02T10:30:00+08:00",
+        "collectedAt": "2026-12-03T10:30:00+08:00",
         "quotes": [
           {
             "assetKey": "bond:019792",
@@ -2590,94 +2548,82 @@
           {
             "assetKey": "stock:000001",
             "status": "available",
-            "dayChange": -0.0016,
-            "asOf": "2026-12-02T02:45:45.000Z",
+            "dayChange": 0.0017,
+            "asOf": "2026-12-03T02:45:51.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:002142",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": 0.0137,
+            "asOf": "2026-12-03T02:45:51.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:600000",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": 0.001,
+            "asOf": "2026-12-03T02:45:52.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:600036",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.0005,
+            "asOf": "2026-12-03T02:45:52.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:600919",
             "status": "available",
-            "dayChange": -0.0116,
-            "asOf": "2026-12-02T02:45:47.000Z",
+            "dayChange": 0.0037,
+            "asOf": "2026-12-03T02:45:50.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:601166",
             "status": "available",
-            "dayChange": -0.0025,
-            "asOf": "2026-12-02T02:45:45.000Z",
+            "dayChange": -0.001,
+            "asOf": "2026-12-03T02:45:51.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:601229",
             "status": "available",
-            "dayChange": -0.0012,
-            "asOf": "2026-12-02T02:45:47.000Z",
+            "dayChange": 0.0024,
+            "asOf": "2026-12-03T02:45:51.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:601288",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.013,
+            "asOf": "2026-12-03T02:45:50.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:601328",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.0023,
+            "asOf": "2026-12-03T02:45:51.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:601398",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.0055,
+            "asOf": "2026-12-03T02:45:51.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "target-etf:515290",
@@ -2692,14 +2638,14 @@
         ]
       },
       "prediction": {
-        "predictionKey": "cn-001595:2026-12-02:cn-baseline-v1",
+        "predictionKey": "cn-001595:2026-12-03:cn-baseline-v1",
         "fundId": "cn-001595",
-        "predictionDate": "2026-12-02",
-        "targetTradeDate": "2026-12-02",
-        "predictedReturn": -0.003657278866518077,
+        "predictionDate": "2026-12-03",
+        "targetTradeDate": "2026-12-03",
+        "predictedReturn": -0.00394105092151431,
         "direction": "down",
-        "confidence": 0.1912736750066299,
-        "featureTimestamp": "2026-12-02T10:30:00+08:00",
+        "confidence": 0.19036064817057732,
+        "featureTimestamp": "2026-12-03T10:30:00+08:00",
         "holdingsReportDate": "2026-09-30",
         "featureCoverage": 0,
         "modelVersion": "cn-baseline-v1",
@@ -2715,8 +2661,8 @@
           },
           {
             "feature": "nav-momentum",
-            "value": -0.0032059631591795147,
-            "contribution": -0.000641192631835903,
+            "value": -0.004334583914223011,
+            "contribution": -0.0008669167828446022,
             "note": "仅使用预测日前已经披露的最近净值"
           },
           {
@@ -2733,8 +2679,8 @@
       },
       "predictionAvailability": {
         "status": "available",
-        "date": "2026-12-02",
-        "reason": "2026-12-02 上午预测已生成。"
+        "date": "2026-12-03",
+        "reason": "2026-12-03 上午预测已生成。"
       },
       "evaluation": null,
       "rollingMetrics": {
@@ -2761,8 +2707,8 @@
       },
       "latestQuote": {
         "fundId": "cn-161723",
-        "date": "2026-12-01",
-        "nav": 1.8618,
+        "date": "2026-12-02",
+        "nav": 1.8532,
         "price": null,
         "benchmarkPrice": null,
         "currency": "CNY",
@@ -2772,10 +2718,10 @@
           "source": "eastmoney-fund-v2",
           "dataMode": "real",
           "isSimulated": false,
-          "collectedAt": "2026-12-02T10:30:00+08:00",
+          "collectedAt": "2026-12-03T10:30:00+08:00",
           "warnings": [
             "日终单位净值，不是盘中估值或交易价格。",
-            "最近已公布净值日期为 2026-12-01。"
+            "最近已公布净值日期为 2026-12-02。"
           ],
           "missingFields": [
             "price",
@@ -2785,20 +2731,20 @@
       },
       "analytics": {
         "fundId": "cn-161723",
-        "asOf": "2026-12-01",
-        "nav": 1.8618,
+        "asOf": "2026-12-02",
+        "nav": 1.8532,
         "price": null,
         "returns": {
-          "day": 0.004369639100177958,
-          "week": -0.01575385916684291,
-          "month": 0.013500272182906947,
-          "year": 0.07961728037112215
+          "day": -0.004619185734235698,
+          "week": -0.02117995035123854,
+          "month": 0.017514961840443766,
+          "year": 0.07444341372912788
         },
-        "annualizedVolatility": 0.1422958100009448,
+        "annualizedVolatility": 0.14237157329310968,
         "maxDrawdown": -0.12913621453645618,
         "movingAverages": {
-          "day20": 1.855695,
-          "day60": 1.7915016666666663
+          "day20": 1.8583150000000004,
+          "day60": 1.79342
         },
         "benchmarkReturn": null,
         "excessReturn": null,
@@ -2992,7 +2938,7 @@
           "source": "eastmoney-position-v1",
           "dataMode": "real",
           "isSimulated": false,
-          "collectedAt": "2026-12-02T10:30:00+08:00",
+          "collectedAt": "2026-12-03T10:30:00+08:00",
           "warnings": [
             "定期报告持仓，非实时仓位；权重为占基金净值比例。",
             "地域未由源数据可靠披露，因此不做推断。"
@@ -3004,7 +2950,7 @@
       },
       "holdingQuotes": {
         "fundId": "cn-161723",
-        "collectedAt": "2026-12-02T10:30:00+08:00",
+        "collectedAt": "2026-12-03T10:30:00+08:00",
         "quotes": [
           {
             "assetKey": "bond:019792",
@@ -3039,106 +2985,94 @@
           {
             "assetKey": "stock:000001",
             "status": "available",
-            "dayChange": -0.0016,
-            "asOf": "2026-12-02T02:45:45.000Z",
+            "dayChange": 0.0017,
+            "asOf": "2026-12-03T02:45:51.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:002142",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": 0.0137,
+            "asOf": "2026-12-03T02:45:51.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:600000",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": 0.001,
+            "asOf": "2026-12-03T02:45:52.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:600036",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.0005,
+            "asOf": "2026-12-03T02:45:52.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:600919",
             "status": "available",
-            "dayChange": -0.0116,
-            "asOf": "2026-12-02T02:45:47.000Z",
+            "dayChange": 0.0037,
+            "asOf": "2026-12-03T02:45:50.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:601166",
             "status": "available",
-            "dayChange": -0.0025,
-            "asOf": "2026-12-02T02:45:45.000Z",
+            "dayChange": -0.001,
+            "asOf": "2026-12-03T02:45:51.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:601229",
             "status": "available",
-            "dayChange": -0.0012,
-            "asOf": "2026-12-02T02:45:47.000Z",
+            "dayChange": 0.0024,
+            "asOf": "2026-12-03T02:45:51.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:601288",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.013,
+            "asOf": "2026-12-03T02:45:50.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:601328",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.0023,
+            "asOf": "2026-12-03T02:45:51.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:601398",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.0055,
+            "asOf": "2026-12-03T02:45:51.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           }
         ]
       },
       "prediction": {
-        "predictionKey": "cn-161723:2026-12-02:cn-baseline-v1",
+        "predictionKey": "cn-161723:2026-12-03:cn-baseline-v1",
         "fundId": "cn-161723",
-        "predictionDate": "2026-12-02",
-        "targetTradeDate": "2026-12-02",
-        "predictedReturn": -0.003638005909796275,
+        "predictionDate": "2026-12-03",
+        "targetTradeDate": "2026-12-03",
+        "predictedReturn": -0.003915481692403417,
         "direction": "down",
-        "confidence": 0.1914556951512808,
-        "featureTimestamp": "2026-12-02T10:30:00+08:00",
+        "confidence": 0.19055894160524023,
+        "featureTimestamp": "2026-12-03T10:30:00+08:00",
         "holdingsReportDate": "2026-09-30",
         "featureCoverage": 0,
         "modelVersion": "cn-baseline-v1",
@@ -3154,8 +3088,8 @@
           },
           {
             "feature": "nav-momentum",
-            "value": -0.003129310583338074,
-            "contribution": -0.0006258621166676148,
+            "value": -0.004232889747525026,
+            "contribution": -0.0008465779495050053,
             "note": "仅使用预测日前已经披露的最近净值"
           },
           {
@@ -3172,8 +3106,8 @@
       },
       "predictionAvailability": {
         "status": "available",
-        "date": "2026-12-02",
-        "reason": "2026-12-02 上午预测已生成。"
+        "date": "2026-12-03",
+        "reason": "2026-12-03 上午预测已生成。"
       },
       "evaluation": null,
       "rollingMetrics": {
@@ -3200,8 +3134,8 @@
       },
       "latestQuote": {
         "fundId": "cn-018993",
-        "date": "2026-12-01",
-        "nav": 2.7784,
+        "date": "2026-12-02",
+        "nav": 2.8063,
         "price": null,
         "benchmarkPrice": null,
         "currency": "CNY",
@@ -3211,10 +3145,10 @@
           "source": "eastmoney-fund-v2",
           "dataMode": "real",
           "isSimulated": false,
-          "collectedAt": "2026-12-02T10:30:00+08:00",
+          "collectedAt": "2026-12-03T10:30:00+08:00",
           "warnings": [
             "日终单位净值，不是盘中估值或交易价格。",
-            "最近已公布净值日期为 2026-12-01。"
+            "最近已公布净值日期为 2026-12-02。"
           ],
           "missingFields": [
             "price",
@@ -3224,20 +3158,20 @@
       },
       "analytics": {
         "fundId": "cn-018993",
-        "asOf": "2026-12-01",
-        "nav": 2.7784,
+        "asOf": "2026-12-02",
+        "nav": 2.8063,
         "price": null,
         "returns": {
-          "day": -0.022137753845070884,
-          "week": 0.09770455533167399,
-          "month": 0.02827535159141381,
-          "year": -0.034036783367520806
+          "day": 0.01004175064785473,
+          "week": 0.1596280991735537,
+          "month": 0.038293621429628555,
+          "year": -0.024268975348562427
         },
-        "annualizedVolatility": 0.46938764853586307,
+        "annualizedVolatility": 0.4691866233869002,
         "maxDrawdown": -0.521607232546459,
         "movingAverages": {
-          "day20": 2.6053150000000005,
-          "day60": 3.084276666666667
+          "day20": 2.60969,
+          "day60": 3.0713366666666664
         },
         "benchmarkReturn": null,
         "excessReturn": null,
@@ -3452,7 +3386,7 @@
           "source": "eastmoney-position-v1",
           "dataMode": "real",
           "isSimulated": false,
-          "collectedAt": "2026-12-02T10:30:00+08:00",
+          "collectedAt": "2026-12-03T10:30:00+08:00",
           "warnings": [
             "定期报告持仓，非实时仓位；权重为占基金净值比例。",
             "地域未由源数据可靠披露，因此不做推断。"
@@ -3464,113 +3398,99 @@
       },
       "holdingQuotes": {
         "fundId": "cn-018993",
-        "collectedAt": "2026-12-02T10:30:00+08:00",
+        "collectedAt": "2026-12-03T10:30:00+08:00",
         "quotes": [
           {
             "assetKey": "stock:002463",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.0216,
+            "asOf": "2026-12-03T02:46:06.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:002916",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.0339,
+            "asOf": "2026-12-03T02:45:42.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:002938",
             "status": "available",
-            "dayChange": 0.0106,
-            "asOf": "2026-12-02T02:46:12.000Z",
+            "dayChange": 0.0028,
+            "asOf": "2026-12-03T02:46:06.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:300308",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.0118,
+            "asOf": "2026-12-03T02:45:42.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:300502",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.0288,
+            "asOf": "2026-12-03T02:45:42.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:300661",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.0137,
+            "asOf": "2026-12-03T02:46:06.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:301550",
             "status": "available",
-            "dayChange": -0.0322,
-            "asOf": "2026-12-02T02:46:12.000Z",
+            "dayChange": -0.0266,
+            "asOf": "2026-12-03T02:46:06.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:603179",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": -0.0245,
+            "asOf": "2026-12-03T02:46:06.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           },
           {
             "assetKey": "stock:688256",
             "status": "available",
-            "dayChange": -0.0236,
-            "asOf": "2026-12-02T02:45:22.000Z",
+            "dayChange": -0.0456,
+            "asOf": "2026-12-03T02:45:40.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": []
           },
           {
             "assetKey": "stock:688498",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "available",
+            "dayChange": 0.0131,
+            "asOf": "2026-12-03T02:46:07.000Z",
             "source": "eastmoney-push2-v1",
-            "warnings": [
-              "Eastmoney request failed after 3 attempts"
-            ]
+            "warnings": []
           }
         ]
       },
       "prediction": {
-        "predictionKey": "cn-018993:2026-12-02:cn-baseline-v1",
+        "predictionKey": "cn-018993:2026-12-03:cn-baseline-v1",
         "fundId": "cn-018993",
-        "predictionDate": "2026-12-02",
-        "targetTradeDate": "2026-12-02",
-        "predictedReturn": 0.002252542028208448,
+        "predictionDate": "2026-12-03",
+        "targetTradeDate": "2026-12-03",
+        "predictedReturn": 0.004964781217167193,
         "direction": "up",
-        "confidence": 0.1288577390253774,
-        "featureTimestamp": "2026-12-02T10:30:00+08:00",
+        "confidence": 0.1225720720199328,
+        "featureTimestamp": "2026-12-03T10:30:00+08:00",
         "holdingsReportDate": "2026-09-30",
         "featureCoverage": 0,
         "modelVersion": "cn-baseline-v1",
@@ -3586,8 +3506,8 @@
           },
           {
             "feature": "nav-momentum",
-            "value": 0.020298629357749665,
-            "contribution": 0.004059725871549933,
+            "value": 0.031085771316959887,
+            "contribution": 0.006217154263391977,
             "note": "仅使用预测日前已经披露的最近净值"
           },
           {
@@ -3604,8 +3524,8 @@
       },
       "predictionAvailability": {
         "status": "available",
-        "date": "2026-12-02",
-        "reason": "2026-12-02 上午预测已生成。"
+        "date": "2026-12-03",
+        "reason": "2026-12-03 上午预测已生成。"
       },
       "evaluation": null,
       "rollingMetrics": {
@@ -3632,8 +3552,8 @@
       },
       "latestQuote": {
         "fundId": "cn-017641",
-        "date": "2026-11-30",
-        "nav": 1.6219,
+        "date": "2026-12-01",
+        "nav": 1.6338,
         "price": null,
         "benchmarkPrice": null,
         "currency": "CNY",
@@ -3643,10 +3563,10 @@
           "source": "eastmoney-fund-v2",
           "dataMode": "real",
           "isSimulated": false,
-          "collectedAt": "2026-12-02T10:30:00+08:00",
+          "collectedAt": "2026-12-03T10:30:00+08:00",
           "warnings": [
             "日终单位净值，不是盘中估值或交易价格。",
-            "最近已公布净值日期为 2026-11-30。"
+            "最近已公布净值日期为 2026-12-01。"
           ],
           "missingFields": [
             "price",
@@ -3656,20 +3576,20 @@
       },
       "analytics": {
         "fundId": "cn-017641",
-        "asOf": "2026-11-30",
-        "nav": 1.6219,
+        "asOf": "2026-12-01",
+        "nav": 1.6338,
         "price": null,
         "returns": {
-          "day": 0.005954226880853231,
-          "week": 0.01261160017481422,
-          "month": -0.029151203160541206,
-          "year": 0.025675077467906204
+          "day": 0.007337073802330618,
+          "week": 0.025032938076416267,
+          "month": -0.022028013887226194,
+          "year": 0.03786050057171897
         },
-        "annualizedVolatility": 0.14082520232830137,
+        "annualizedVolatility": 0.1406382549768207,
         "maxDrawdown": -0.11275415896487984,
         "movingAverages": {
-          "day20": 1.6286400000000003,
-          "day60": 1.6767499999999997
+          "day20": 1.6269200000000006,
+          "day60": 1.6755133333333334
         },
         "benchmarkReturn": null,
         "excessReturn": null,
@@ -3819,7 +3739,7 @@
           "source": "eastmoney-position-v1",
           "dataMode": "real",
           "isSimulated": false,
-          "collectedAt": "2026-12-02T10:30:00+08:00",
+          "collectedAt": "2026-12-03T10:30:00+08:00",
           "warnings": [
             "定期报告持仓，非实时仓位；权重为占基金净值比例。",
             "地域未由源数据可靠披露，因此不做推断。"
@@ -3831,121 +3751,121 @@
       },
       "holdingQuotes": {
         "fundId": "cn-017641",
-        "collectedAt": "2026-12-02T10:30:00+08:00",
+        "collectedAt": "2026-12-03T10:30:00+08:00",
         "quotes": [
           {
             "assetKey": "stock:AAPL",
             "status": "stale",
-            "dayChange": -0.0079,
-            "asOf": "2026-12-01T21:00:00.000Z",
+            "dayChange": -0.0007,
+            "asOf": "2026-12-02T21:00:00.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": [
-              "最新可用行情时间为 2026-12-01T21:00:00.000Z。"
+              "最新可用行情时间为 2026-12-02T21:00:00.000Z。"
             ]
           },
           {
             "assetKey": "stock:AMZN",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "stale",
+            "dayChange": 0,
+            "asOf": "2026-12-02T21:00:00.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": [
-              "Eastmoney request failed after 3 attempts"
+              "最新可用行情时间为 2026-12-02T21:00:00.000Z。"
             ]
           },
           {
             "assetKey": "stock:AVGO",
             "status": "stale",
-            "dayChange": 0.0541,
-            "asOf": "2026-12-01T21:00:00.000Z",
+            "dayChange": -0.0044,
+            "asOf": "2026-12-02T21:00:00.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": [
-              "最新可用行情时间为 2026-12-01T21:00:00.000Z。"
+              "最新可用行情时间为 2026-12-02T21:00:00.000Z。"
             ]
           },
           {
             "assetKey": "stock:GOOG",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "stale",
+            "dayChange": -0.0273,
+            "asOf": "2026-12-02T21:00:00.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": [
-              "Eastmoney request failed after 3 attempts"
+              "最新可用行情时间为 2026-12-02T21:00:00.000Z。"
             ]
           },
           {
             "assetKey": "stock:GOOGL",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "stale",
+            "dayChange": -0.0278,
+            "asOf": "2026-12-02T21:00:00.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": [
-              "Eastmoney request failed after 3 attempts"
+              "最新可用行情时间为 2026-12-02T21:00:00.000Z。"
             ]
           },
           {
             "assetKey": "stock:META",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "stale",
+            "dayChange": -0.0026,
+            "asOf": "2026-12-02T21:00:00.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": [
-              "Eastmoney request failed after 3 attempts"
+              "最新可用行情时间为 2026-12-02T21:00:00.000Z。"
             ]
           },
           {
             "assetKey": "stock:MSFT",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "stale",
+            "dayChange": 0.0023,
+            "asOf": "2026-12-02T21:00:00.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": [
-              "Eastmoney request failed after 3 attempts"
+              "最新可用行情时间为 2026-12-02T21:00:00.000Z。"
             ]
           },
           {
             "assetKey": "stock:MU",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "stale",
+            "dayChange": -0.0165,
+            "asOf": "2026-12-02T21:00:00.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": [
-              "Eastmoney request failed after 3 attempts"
+              "最新可用行情时间为 2026-12-02T21:00:00.000Z。"
             ]
           },
           {
             "assetKey": "stock:NVDA",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "stale",
+            "dayChange": -0.03,
+            "asOf": "2026-12-02T21:00:00.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": [
-              "Eastmoney request failed after 3 attempts"
+              "最新可用行情时间为 2026-12-02T21:00:00.000Z。"
             ]
           },
           {
             "assetKey": "stock:TSLA",
-            "status": "unavailable",
-            "dayChange": null,
-            "asOf": null,
+            "status": "stale",
+            "dayChange": 0.0003,
+            "asOf": "2026-12-02T21:00:00.000Z",
             "source": "eastmoney-push2-v1",
             "warnings": [
-              "Eastmoney request failed after 3 attempts"
+              "最新可用行情时间为 2026-12-02T21:00:00.000Z。"
             ]
           }
         ]
       },
       "prediction": {
-        "predictionKey": "cn-017641:2026-12-02:cn-baseline-v1",
+        "predictionKey": "cn-017641:2026-12-03:cn-baseline-v1",
         "fundId": "cn-017641",
-        "predictionDate": "2026-12-02",
-        "targetTradeDate": "2026-12-02",
-        "predictedReturn": -0.0016058460115354356,
+        "predictionDate": "2026-12-03",
+        "targetTradeDate": "2026-12-03",
+        "predictedReturn": -0.005040022533710804,
         "direction": "down",
-        "confidence": 0.20513028936426808,
-        "featureTimestamp": "2026-12-02T10:30:00+08:00",
+        "confidence": 0.2871228486548755,
+        "featureTimestamp": "2026-12-03T10:30:00+08:00",
         "holdingsReportDate": "2026-09-30",
-        "featureCoverage": 0.09409999999999999,
+        "featureCoverage": 0.3701,
         "modelVersion": "cn-baseline-v1",
         "modelStatus": "calibrated",
         "sampleCount": 191,
@@ -3953,14 +3873,14 @@
         "contributions": [
           {
             "feature": "disclosed-holdings",
-            "value": 0.00791296493092455,
-            "contribution": 0.00048399650000000005,
+            "value": -0.011373088354498786,
+            "contribution": -0.0027359670000000006,
             "note": "已披露持仓权重内归一，并按可报价覆盖率折扣"
           },
           {
             "feature": "nav-momentum",
-            "value": 0.0025330314386262432,
-            "contribution": 0.0005066062877252486,
+            "value": 0.0049744113611077,
+            "contribution": 0.0009948822722215401,
             "note": "仅使用预测日前已经披露的最近净值"
           },
           {
@@ -3972,14 +3892,13 @@
         ],
         "warnings": [
           "披露持仓仅覆盖基金净值的 37.0%，不代表完整组合。",
-          "可报价持仓覆盖率低，预测已显著降权。",
           "QDII 净值与境外市场/汇率存在时差，上午行情覆盖有限。"
         ]
       },
       "predictionAvailability": {
         "status": "available",
-        "date": "2026-12-02",
-        "reason": "2026-12-02 上午预测已生成。"
+        "date": "2026-12-03",
+        "reason": "2026-12-03 上午预测已生成。"
       },
       "evaluation": null,
       "rollingMetrics": {
