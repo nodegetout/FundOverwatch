@@ -1,86 +1,102 @@
 {
   "fundId": "cn-002983",
-  "collectedAt": "2026-12-07T10:30:00+08:00",
+  "collectedAt": "2026-12-07T22:30:00+08:00",
   "quotes": [
     {
       "assetKey": "stock:000738",
-      "status": "available",
-      "dayChange": -0.0216,
-      "asOf": "2026-12-07T02:37:00.000Z",
+      "status": "unavailable",
+      "dayChange": null,
+      "asOf": null,
       "source": "eastmoney-push2-v1",
-      "warnings": []
+      "warnings": [
+        "Eastmoney request failed after 3 attempts"
+      ]
     },
     {
       "assetKey": "stock:000801",
-      "status": "available",
-      "dayChange": 0.0277,
-      "asOf": "2026-12-07T02:37:00.000Z",
+      "status": "unavailable",
+      "dayChange": null,
+      "asOf": null,
       "source": "eastmoney-push2-v1",
-      "warnings": []
+      "warnings": [
+        "Eastmoney request failed after 3 attempts"
+      ]
     },
     {
       "assetKey": "stock:002025",
-      "status": "available",
-      "dayChange": -0.027,
-      "asOf": "2026-12-07T02:37:00.000Z",
+      "status": "unavailable",
+      "dayChange": null,
+      "asOf": null,
       "source": "eastmoney-push2-v1",
-      "warnings": []
+      "warnings": [
+        "Eastmoney request failed after 3 attempts"
+      ]
     },
     {
       "assetKey": "stock:300855",
       "status": "available",
-      "dayChange": -0.0185,
-      "asOf": "2026-12-07T02:36:57.000Z",
+      "dayChange": -0.03,
+      "asOf": "2026-12-07T07:34:30.000Z",
       "source": "eastmoney-push2-v1",
       "warnings": []
     },
     {
       "assetKey": "stock:301571",
-      "status": "available",
-      "dayChange": -0.0766,
-      "asOf": "2026-12-07T02:37:00.000Z",
+      "status": "unavailable",
+      "dayChange": null,
+      "asOf": null,
       "source": "eastmoney-push2-v1",
-      "warnings": []
+      "warnings": [
+        "Eastmoney request failed after 3 attempts"
+      ]
     },
     {
       "assetKey": "stock:603268",
-      "status": "available",
-      "dayChange": -0.0212,
-      "asOf": "2026-12-07T02:36:59.000Z",
+      "status": "unavailable",
+      "dayChange": null,
+      "asOf": null,
       "source": "eastmoney-push2-v1",
-      "warnings": []
+      "warnings": [
+        "Eastmoney request failed after 3 attempts"
+      ]
     },
     {
       "assetKey": "stock:605123",
-      "status": "available",
-      "dayChange": -0.0261,
-      "asOf": "2026-12-07T02:36:58.000Z",
+      "status": "unavailable",
+      "dayChange": null,
+      "asOf": null,
       "source": "eastmoney-push2-v1",
-      "warnings": []
+      "warnings": [
+        "Eastmoney request failed after 3 attempts"
+      ]
     },
     {
       "assetKey": "stock:688002",
       "status": "available",
-      "dayChange": 0.0118,
-      "asOf": "2026-12-07T02:36:59.000Z",
+      "dayChange": -0.0161,
+      "asOf": "2026-12-07T08:11:50.000Z",
       "source": "eastmoney-push2-v1",
       "warnings": []
     },
     {
       "assetKey": "stock:688231",
-      "status": "available",
-      "dayChange": -0.0329,
-      "asOf": "2026-12-07T02:36:58.000Z",
+      "status": "unavailable",
+      "dayChange": null,
+      "asOf": null,
       "source": "eastmoney-push2-v1",
-      "warnings": []
+      "warnings": [
+        "Eastmoney request failed after 3 attempts"
+      ]
     },
     {
       "assetKey": "stock:688239",
-      "status": "available",
-      "dayChange": -0.033,
-      "asOf": "2026-12-07T02:37:01.000Z",
+      "status": "unavailable",
+      "dayChange": null,
+      "asOf": null,
       "source": "eastmoney-push2-v1",
-      "warnings": []
+      "warnings": [
+        "Eastmoney request failed after 3 attempts"
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "fundId": "cn-005051",
-  "collectedAt": "2026-12-07T10:30:00+08:00",
+  "collectedAt": "2026-12-07T22:30:00+08:00",
   "quotes": [
     {
       "assetKey": "stock:00144",
@@ -66,7 +66,7 @@
       "assetKey": "stock:00941",
       "status": "available",
       "dayChange": 0.0065,
-      "asOf": "2026-12-07T02:36:50.000Z",
+      "asOf": "2026-12-07T08:08:08.000Z",
       "source": "eastmoney-push2-v1",
       "warnings": []
     },

@@ -4,17 +4,17 @@
   "periodKey": "2026-11",
   "startDate": "2026-11-01",
   "endDate": "2026-11-30",
-  "status": "provisional",
-  "generatedAt": "2026-12-01T22:30:00+08:00",
+  "status": "final",
+  "generatedAt": "2026-12-07T22:30:00+08:00",
   "modelVersion": "cn-baseline-v1",
   "metrics": {
-    "sampleCount": 103,
-    "directionAccuracy": 0.5048543689320388,
-    "mae": 0.011360302223264384,
-    "rmse": 0.01750435556876458,
-    "meanError": 0.0006464693739533987
+    "sampleCount": 104,
+    "directionAccuracy": 0.5,
+    "mae": 0.011328346272654267,
+    "rmse": 0.017437814037300794,
+    "meanError": 0.0007175310468943465
   },
-  "missingRate": 0.009615384615384616,
+  "missingRate": 0,
   "byFund": {
     "cn-001595": {
       "sampleCount": 13,
@@ -38,11 +38,11 @@
       "meanError": 0.0019710887810420875
     },
     "cn-017641": {
-      "sampleCount": 12,
-      "directionAccuracy": 0.5,
-      "mae": 0.01389442349334061,
-      "rmse": 0.01893226656964085,
-      "meanError": -0.0014270316508749221
+      "sampleCount": 13,
+      "directionAccuracy": 0.46153846153846156,
+      "mae": 0.013443843483069177,
+      "rmse": 0.018325602317116788,
+      "meanError": -0.0006990381885143914
     },
     "cn-018736": {
       "sampleCount": 13,
@@ -75,20 +75,20 @@
   },
   "byConfidence": {
     "low": {
-      "sampleCount": 103,
-      "directionAccuracy": 0.5048543689320388,
-      "mae": 0.011360302223264384,
-      "rmse": 0.01750435556876458,
-      "meanError": 0.0006464693739533987
+      "sampleCount": 104,
+      "directionAccuracy": 0.5,
+      "mae": 0.011328346272654267,
+      "rmse": 0.017437814037300794,
+      "meanError": 0.0007175310468943465
     }
   },
   "byCoverage": {
     "low": {
-      "sampleCount": 96,
-      "directionAccuracy": 0.53125,
-      "mae": 0.010936259425137866,
-      "rmse": 0.017172986625789064,
-      "meanError": 0.00042297372658437653
+      "sampleCount": 97,
+      "directionAccuracy": 0.5257731958762887,
+      "mae": 0.010906368950237598,
+      "rmse": 0.01710371412624493,
+      "meanError": 0.0005014676403289909
     },
     "medium": {
       "sampleCount": 7,
@@ -101,10 +101,10 @@
   "bestCase": "cn-005051:2026-11-25:cn-baseline-v1",
   "worstCase": "cn-018993:2026-11-11:cn-baseline-v1",
   "modelChange": {
-    "previousBias": -0.0036525730273061175,
-    "newBias": -0.0036525730273061175,
-    "previousScale": 1.2447158597509214,
-    "newScale": 1.2447158597509214,
+    "previousBias": -0.002267959811514478,
+    "newBias": -0.002267959811514478,
+    "previousScale": 1.2571630183484306,
+    "newScale": 1.2571630183484306,
     "applied": false
   }
 }
