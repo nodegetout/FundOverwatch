@@ -1,29 +1,6 @@
 [
   {
     "fundId": "cn-005051",
-    "date": "2025-11-12",
-    "nav": 1.3412,
-    "price": null,
-    "benchmarkPrice": null,
-    "currency": "CNY",
-    "valuation": "final",
-    "quality": {
-      "status": "partial",
-      "source": "eastmoney-fund-v2",
-      "dataMode": "real",
-      "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
-      "warnings": [
-        "日终单位净值，不是盘中估值或交易价格。"
-      ],
-      "missingFields": [
-        "price",
-        "benchmarkPrice"
-      ]
-    }
-  },
-  {
-    "fundId": "cn-005051",
     "date": "2025-11-13",
     "nav": 1.3395,
     "price": null,
@@ -35,7 +12,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -58,7 +35,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -81,7 +58,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -104,7 +81,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -127,7 +104,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -150,7 +127,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -173,7 +150,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -196,7 +173,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -219,7 +196,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -242,7 +219,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -265,7 +242,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -288,7 +265,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -311,7 +288,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -334,7 +311,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -357,7 +334,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -380,7 +357,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -403,7 +380,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -426,7 +403,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -449,7 +426,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -472,7 +449,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -495,7 +472,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -518,7 +495,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -541,7 +518,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -564,7 +541,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -587,7 +564,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -610,7 +587,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -633,7 +610,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -656,7 +633,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -679,7 +656,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -702,7 +679,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -725,7 +702,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -748,7 +725,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -771,7 +748,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -794,7 +771,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],
@@ -817,7 +794,7 @@
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-07T22:30:00+08:00",
+      "collectedAt": "2026-12-08T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。"
       ],

@@ -1,13 +1,13 @@
 {
   "modelVersion": "cn-baseline-v1",
-  "updatedAt": "2026-12-07T22:30:00+08:00",
+  "updatedAt": "2026-12-08T22:30:00+08:00",
   "trainingCutoff": "2026-12-07",
-  "sampleCount": 231,
-  "bias": -0.0024252308218421087,
-  "scale": 1.269734648531915,
-  "directionAccuracy": 0.425,
-  "mae": 0.009272256194141496,
-  "rmse": 0.013042276460955477,
+  "sampleCount": 232,
+  "bias": -0.0031649621479066716,
+  "scale": 1.282431995017234,
+  "directionAccuracy": 1,
+  "mae": 0.00739731326064563,
+  "rmse": 0.00739731326064563,
   "appliedEvaluationKeys": [
     "cn-001595:2026-10-08:cn-baseline-v1",
     "cn-002983:2026-10-08:cn-baseline-v1",
@@ -239,6 +239,7 @@
     "cn-161723:2026-12-02:cn-baseline-v1",
     "cn-161723:2026-12-03:cn-baseline-v1",
     "cn-161723:2026-12-04:cn-baseline-v1",
-    "cn-161723:2026-12-07:cn-baseline-v1"
+    "cn-161723:2026-12-07:cn-baseline-v1",
+    "cn-017641:2026-12-07:cn-baseline-v1"
   ]
 }
