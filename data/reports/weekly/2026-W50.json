@@ -1,0 +1,103 @@
+{
+  "reportKey": "weekly:2026-W50",
+  "period": "weekly",
+  "periodKey": "2026-W50",
+  "startDate": "2026-12-07",
+  "endDate": "2026-12-11",
+  "status": "provisional",
+  "generatedAt": "2026-12-12T22:30:00+08:00",
+  "modelVersion": "cn-baseline-v1",
+  "metrics": {
+    "sampleCount": 23,
+    "directionAccuracy": 0.43478260869565216,
+    "mae": 0.008169938727952365,
+    "rmse": 0.010945594723667868,
+    "meanError": 0.0009813210946945455
+  },
+  "missingRate": 0.041666666666666664,
+  "byFund": {
+    "cn-001595": {
+      "sampleCount": 3,
+      "directionAccuracy": 0.6666666666666666,
+      "mae": 0.004340117068840847,
+      "rmse": 0.004789302916512746,
+      "meanError": 0.004340117068840847
+    },
+    "cn-002983": {
+      "sampleCount": 3,
+      "directionAccuracy": 0.6666666666666666,
+      "mae": 0.018909428020987325,
+      "rmse": 0.020812374137084155,
+      "meanError": -0.011525983282687884
+    },
+    "cn-005051": {
+      "sampleCount": 3,
+      "directionAccuracy": 0.3333333333333333,
+      "mae": 0.0048573372226020815,
+      "rmse": 0.005255696327875785,
+      "meanError": 0.0048573372226020815
+    },
+    "cn-017641": {
+      "sampleCount": 2,
+      "directionAccuracy": 0.5,
+      "mae": 0.006298245136898626,
+      "rmse": 0.006393421818174048,
+      "meanError": -0.0010990681237470039
+    },
+    "cn-018736": {
+      "sampleCount": 3,
+      "directionAccuracy": 0,
+      "mae": 0.003739571905193319,
+      "rmse": 0.0038280377732791407,
+      "meanError": 0.003739571905193319
+    },
+    "cn-018993": {
+      "sampleCount": 3,
+      "directionAccuracy": 0.3333333333333333,
+      "mae": 0.014850972080775938,
+      "rmse": 0.017352932409518004,
+      "meanError": -0.0034713584829104346
+    },
+    "cn-025852": {
+      "sampleCount": 3,
+      "directionAccuracy": 0.3333333333333333,
+      "mae": 0.007383544152718513,
+      "rmse": 0.008266848201634976,
+      "meanError": 0.005960093005533918
+    },
+    "cn-161723": {
+      "sampleCount": 3,
+      "directionAccuracy": 0.6666666666666666,
+      "mae": 0.004356396371917675,
+      "rmse": 0.00484033491188311,
+      "meanError": 0.004356396371917675
+    }
+  },
+  "byConfidence": {
+    "low": {
+      "sampleCount": 23,
+      "directionAccuracy": 0.43478260869565216,
+      "mae": 0.008169938727952365,
+      "rmse": 0.010945594723667868,
+      "meanError": 0.0009813210946945455
+    }
+  },
+  "byCoverage": {
+    "low": {
+      "sampleCount": 23,
+      "directionAccuracy": 0.43478260869565216,
+      "mae": 0.008169938727952365,
+      "rmse": 0.010945594723667868,
+      "meanError": 0.0009813210946945455
+    }
+  },
+  "bestCase": "cn-025852:2026-12-09:cn-baseline-v1",
+  "worstCase": "cn-002983:2026-12-07:cn-baseline-v1",
+  "modelChange": {
+    "previousBias": -0.002741280324232717,
+    "newBias": -0.002741280324232717,
+    "previousScale": 1.2952563149674063,
+    "newScale": 1.2952563149674063,
+    "applied": false
+  }
+}
