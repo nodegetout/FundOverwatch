@@ -1,6 +1,6 @@
 {
   "fundId": "cn-018736",
-  "collectedAt": "2026-12-14T10:30:00+08:00",
+  "collectedAt": "2026-12-14T22:30:00+08:00",
   "quotes": [
     {
       "assetKey": "bond:212680034",
@@ -155,80 +155,80 @@
     {
       "assetKey": "stock:002384",
       "status": "available",
-      "dayChange": 0.0143,
-      "asOf": "2026-12-14T02:41:30.000Z",
+      "dayChange": 0.0082,
+      "asOf": "2026-12-14T07:34:30.000Z",
       "source": "eastmoney-push2-v1",
       "warnings": []
     },
     {
       "assetKey": "stock:002436",
       "status": "available",
-      "dayChange": 0.0216,
-      "asOf": "2026-12-14T02:41:30.000Z",
+      "dayChange": 0.0101,
+      "asOf": "2026-12-14T07:34:39.000Z",
       "source": "eastmoney-push2-v1",
       "warnings": []
     },
     {
       "assetKey": "stock:002916",
       "status": "available",
-      "dayChange": 0.0188,
-      "asOf": "2026-12-14T02:41:30.000Z",
+      "dayChange": 0.0052,
+      "asOf": "2026-12-14T07:34:30.000Z",
       "source": "eastmoney-push2-v1",
       "warnings": []
     },
     {
       "assetKey": "stock:00981",
       "status": "available",
-      "dayChange": 0.012,
-      "asOf": "2026-12-14T02:41:31.000Z",
+      "dayChange": 0.011,
+      "asOf": "2026-12-14T08:08:01.000Z",
       "source": "eastmoney-push2-v1",
       "warnings": []
     },
     {
       "assetKey": "stock:300308",
       "status": "available",
-      "dayChange": 0.0044,
-      "asOf": "2026-12-14T02:41:30.000Z",
+      "dayChange": 0.0045,
+      "asOf": "2026-12-14T07:34:51.000Z",
       "source": "eastmoney-push2-v1",
       "warnings": []
     },
     {
       "assetKey": "stock:300502",
       "status": "available",
-      "dayChange": 0.0205,
-      "asOf": "2026-12-14T02:41:30.000Z",
+      "dayChange": 0.0213,
+      "asOf": "2026-12-14T07:34:12.000Z",
       "source": "eastmoney-push2-v1",
       "warnings": []
     },
     {
       "assetKey": "stock:601138",
       "status": "available",
-      "dayChange": 0.0084,
-      "asOf": "2026-12-14T02:41:31.000Z",
+      "dayChange": 0.0019,
+      "asOf": "2026-12-14T08:12:01.000Z",
       "source": "eastmoney-push2-v1",
       "warnings": []
     },
     {
       "assetKey": "stock:601899",
       "status": "available",
-      "dayChange": 0.0186,
-      "asOf": "2026-12-14T02:41:31.000Z",
+      "dayChange": 0.0097,
+      "asOf": "2026-12-14T08:11:49.000Z",
       "source": "eastmoney-push2-v1",
       "warnings": []
     },
     {
       "assetKey": "stock:688256",
       "status": "available",
-      "dayChange": -0.0145,
-      "asOf": "2026-12-14T02:41:30.000Z",
+      "dayChange": -0.0277,
+      "asOf": "2026-12-14T08:11:54.000Z",
       "source": "eastmoney-push2-v1",
       "warnings": []
     },
     {
       "assetKey": "stock:688825",
       "status": "available",
-      "dayChange": 0.0103,
-      "asOf": "2026-12-14T02:41:30.000Z",
+      "dayChange": 0.0133,
+      "asOf": "2026-12-14T08:11:51.000Z",
       "source": "eastmoney-push2-v1",
       "warnings": []
     }
