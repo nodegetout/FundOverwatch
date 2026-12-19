@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T10:30:00+08:00",
+  "generatedAt": "2026-12-19T22:30:00+08:00",
   "asOf": "2026-12-17",
-  "phase": "morning",
+  "phase": "weekly",
   "dataStatus": "partial",
   "dataMode": "real",
   "summaries": [
@@ -487,8 +487,8 @@
       },
       "predictionAvailability": {
         "status": "available",
-        "date": "2026-12-18",
-        "reason": "2026-12-18 上午预测已生成。"
+        "date": "2026-12-19",
+        "reason": "2026-12-19 上午预测已生成。"
       },
       "evaluation": null,
       "rollingMetrics": {
@@ -943,8 +943,8 @@
       },
       "predictionAvailability": {
         "status": "available",
-        "date": "2026-12-18",
-        "reason": "2026-12-18 上午预测已生成。"
+        "date": "2026-12-19",
+        "reason": "2026-12-19 上午预测已生成。"
       },
       "evaluation": null,
       "rollingMetrics": {
@@ -1454,8 +1454,8 @@
       },
       "predictionAvailability": {
         "status": "available",
-        "date": "2026-12-18",
-        "reason": "2026-12-18 上午预测已生成。"
+        "date": "2026-12-19",
+        "reason": "2026-12-19 上午预测已生成。"
       },
       "evaluation": null,
       "rollingMetrics": {
@@ -2335,8 +2335,8 @@
       },
       "predictionAvailability": {
         "status": "available",
-        "date": "2026-12-18",
-        "reason": "2026-12-18 上午预测已生成。"
+        "date": "2026-12-19",
+        "reason": "2026-12-19 上午预测已生成。"
       },
       "evaluation": null,
       "rollingMetrics": {
@@ -2759,8 +2759,8 @@
       },
       "predictionAvailability": {
         "status": "available",
-        "date": "2026-12-18",
-        "reason": "2026-12-18 上午预测已生成。"
+        "date": "2026-12-19",
+        "reason": "2026-12-19 上午预测已生成。"
       },
       "evaluation": null,
       "rollingMetrics": {
@@ -3206,8 +3206,8 @@
       },
       "predictionAvailability": {
         "status": "available",
-        "date": "2026-12-18",
-        "reason": "2026-12-18 上午预测已生成。"
+        "date": "2026-12-19",
+        "reason": "2026-12-19 上午预测已生成。"
       },
       "evaluation": null,
       "rollingMetrics": {
@@ -3628,8 +3628,8 @@
       },
       "predictionAvailability": {
         "status": "available",
-        "date": "2026-12-18",
-        "reason": "2026-12-18 上午预测已生成。"
+        "date": "2026-12-19",
+        "reason": "2026-12-19 上午预测已生成。"
       },
       "evaluation": null,
       "rollingMetrics": {
@@ -4002,8 +4002,8 @@
       },
       "predictionAvailability": {
         "status": "available",
-        "date": "2026-12-18",
-        "reason": "2026-12-18 上午预测已生成。"
+        "date": "2026-12-19",
+        "reason": "2026-12-19 上午预测已生成。"
       },
       "evaluation": null,
       "rollingMetrics": {
@@ -4015,5 +4015,109 @@
       }
     }
   ],
-  "reports": []
+  "reports": [
+    {
+      "reportKey": "weekly:2026-W51",
+      "period": "weekly",
+      "periodKey": "2026-W51",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-18",
+      "status": "provisional",
+      "generatedAt": "2026-12-19T22:30:00+08:00",
+      "modelVersion": "cn-baseline-v1",
+      "metrics": {
+        "sampleCount": 31,
+        "directionAccuracy": 0.5161290322580645,
+        "mae": 0.0048078566843311535,
+        "rmse": 0.006747590618315297,
+        "meanError": 0.0032734236261409326
+      },
+      "missingRate": 0.03125,
+      "byFund": {
+        "cn-001595": {
+          "sampleCount": 4,
+          "directionAccuracy": 1,
+          "mae": 0.001885561566438215,
+          "rmse": 0.0020835877205503833,
+          "meanError": 0.0005343251051411427
+        },
+        "cn-002983": {
+          "sampleCount": 4,
+          "directionAccuracy": 0,
+          "mae": 0.005101768043111732,
+          "rmse": 0.00540548605850829,
+          "meanError": 0.005101768043111732
+        },
+        "cn-005051": {
+          "sampleCount": 4,
+          "directionAccuracy": 0.75,
+          "mae": 0.0019140837947043332,
+          "rmse": 0.002885638204520613,
+          "meanError": 0.0011728719492402266
+        },
+        "cn-017641": {
+          "sampleCount": 3,
+          "directionAccuracy": 0.6666666666666666,
+          "mae": 0.00892407495334439,
+          "rmse": 0.01010885700678916,
+          "meanError": 0.0014749775733560362
+        },
+        "cn-018736": {
+          "sampleCount": 4,
+          "directionAccuracy": 0,
+          "mae": 0.003564288785755732,
+          "rmse": 0.003570215262048901,
+          "meanError": 0.003564288785755732
+        },
+        "cn-018993": {
+          "sampleCount": 4,
+          "directionAccuracy": 0.25,
+          "mae": 0.012634883102142249,
+          "rmse": 0.014142406392848958,
+          "meanError": 0.012634883102142249
+        },
+        "cn-025852": {
+          "sampleCount": 4,
+          "directionAccuracy": 0.75,
+          "mae": 0.0035524456323195617,
+          "rmse": 0.004118064705932274,
+          "meanError": 0.0006814351644930047
+        },
+        "cn-161723": {
+          "sampleCount": 4,
+          "directionAccuracy": 0.75,
+          "mae": 0.0019148021640863345,
+          "rmse": 0.002148375725445675,
+          "meanError": 0.0005732277726911201
+        }
+      },
+      "byConfidence": {
+        "low": {
+          "sampleCount": 31,
+          "directionAccuracy": 0.5161290322580645,
+          "mae": 0.0048078566843311535,
+          "rmse": 0.006747590618315297,
+          "meanError": 0.0032734236261409326
+        }
+      },
+      "byCoverage": {
+        "low": {
+          "sampleCount": 31,
+          "directionAccuracy": 0.5161290322580645,
+          "mae": 0.0048078566843311535,
+          "rmse": 0.006747590618315297,
+          "meanError": 0.0032734236261409326
+        }
+      },
+      "bestCase": "cn-005051:2026-12-17:cn-baseline-v1",
+      "worstCase": "cn-018993:2026-12-16:cn-baseline-v1",
+      "modelChange": {
+        "previousBias": -0.0019566764160383505,
+        "newBias": -0.0019566764160383505,
+        "previousScale": 1.334503876567234,
+        "newScale": 1.334503876567234,
+        "applied": false
+      }
+    }
+  ]
 }
