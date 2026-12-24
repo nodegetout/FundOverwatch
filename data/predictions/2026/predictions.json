@@ -1523,6 +1523,46 @@
     ]
   },
   {
+    "predictionKey": "cn-001595:2026-12-24:cn-baseline-v1",
+    "fundId": "cn-001595",
+    "predictionDate": "2026-12-24",
+    "targetTradeDate": "2026-12-24",
+    "predictedReturn": -0.00031970880908056495,
+    "direction": "flat",
+    "confidence": 0.1928493913589356,
+    "featureTimestamp": "2026-12-24T10:30:00+08:00",
+    "holdingsReportDate": "2026-09-30",
+    "featureCoverage": 0,
+    "modelVersion": "cn-baseline-v1",
+    "modelStatus": "calibrated",
+    "sampleCount": 303,
+    "dataQuality": "unavailable",
+    "contributions": [
+      {
+        "feature": "disclosed-holdings",
+        "value": 0,
+        "contribution": 0,
+        "note": "已披露持仓权重内归一，并按可报价覆盖率折扣"
+      },
+      {
+        "feature": "nav-momentum",
+        "value": 0.004164332149279715,
+        "contribution": 0.0008328664298559431,
+        "note": "仅使用预测日前已经披露的最近净值"
+      },
+      {
+        "feature": "online-bias",
+        "value": -0.0010677172144849523,
+        "contribution": -0.0010677172144849523,
+        "note": "仅由历史已评估预测更新，参数有界"
+      }
+    ],
+    "warnings": [
+      "披露持仓仅覆盖基金净值的 1.5%，不代表完整组合。",
+      "可报价持仓覆盖率低，预测已显著降权。"
+    ]
+  },
+  {
     "predictionKey": "cn-002983:2026-10-08:cn-baseline-v1",
     "fundId": "cn-002983",
     "predictionDate": "2026-10-08",
@@ -3046,6 +3086,46 @@
     ]
   },
   {
+    "predictionKey": "cn-002983:2026-12-24:cn-baseline-v1",
+    "fundId": "cn-002983",
+    "predictionDate": "2026-12-24",
+    "targetTradeDate": "2026-12-24",
+    "predictedReturn": -0.0026518821122063323,
+    "direction": "down",
+    "confidence": 0.15631224674498337,
+    "featureTimestamp": "2026-12-24T10:30:00+08:00",
+    "holdingsReportDate": "2026-09-30",
+    "featureCoverage": 0,
+    "modelVersion": "cn-baseline-v1",
+    "modelStatus": "calibrated",
+    "sampleCount": 303,
+    "dataQuality": "unavailable",
+    "contributions": [
+      {
+        "feature": "disclosed-holdings",
+        "value": 0,
+        "contribution": 0,
+        "note": "已披露持仓权重内归一，并按可报价覆盖率折扣"
+      },
+      {
+        "feature": "nav-momentum",
+        "value": -0.00440147389943466,
+        "contribution": -0.000880294779886932,
+        "note": "仅使用预测日前已经披露的最近净值"
+      },
+      {
+        "feature": "online-bias",
+        "value": -0.0010677172144849523,
+        "contribution": -0.0010677172144849523,
+        "note": "仅由历史已评估预测更新，参数有界"
+      }
+    ],
+    "warnings": [
+      "披露持仓仅覆盖基金净值的 52.2%，不代表完整组合。",
+      "可报价持仓覆盖率低，预测已显著降权。"
+    ]
+  },
+  {
     "predictionKey": "cn-005051:2026-10-08:cn-baseline-v1",
     "fundId": "cn-005051",
     "predictionDate": "2026-10-08",
@@ -4560,6 +4640,46 @@
         "feature": "online-bias",
         "value": -0.0013948509904642744,
         "contribution": -0.0013948509904642744,
+        "note": "仅由历史已评估预测更新，参数有界"
+      }
+    ],
+    "warnings": [
+      "披露持仓仅覆盖基金净值的 24.7%，不代表完整组合。",
+      "可报价持仓覆盖率低，预测已显著降权。"
+    ]
+  },
+  {
+    "predictionKey": "cn-005051:2026-12-24:cn-baseline-v1",
+    "fundId": "cn-005051",
+    "predictionDate": "2026-12-24",
+    "targetTradeDate": "2026-12-24",
+    "predictedReturn": -0.0004021801724844711,
+    "direction": "flat",
+    "confidence": 0.19741291486002238,
+    "featureTimestamp": "2026-12-24T10:30:00+08:00",
+    "holdingsReportDate": "2026-09-30",
+    "featureCoverage": 0,
+    "modelVersion": "cn-baseline-v1",
+    "modelStatus": "calibrated",
+    "sampleCount": 303,
+    "dataQuality": "unavailable",
+    "contributions": [
+      {
+        "feature": "disclosed-holdings",
+        "value": 0,
+        "contribution": 0,
+        "note": "已披露持仓权重内归一，并按可报价覆盖率折扣"
+      },
+      {
+        "feature": "nav-momentum",
+        "value": 0.003861424255366308,
+        "contribution": 0.0007722848510732616,
+        "note": "仅使用预测日前已经披露的最近净值"
+      },
+      {
+        "feature": "online-bias",
+        "value": -0.0010677172144849523,
+        "contribution": -0.0010677172144849523,
         "note": "仅由历史已评估预测更新，参数有界"
       }
     ],
@@ -6111,6 +6231,47 @@
         "feature": "online-bias",
         "value": -0.0013948509904642744,
         "contribution": -0.0013948509904642744,
+        "note": "仅由历史已评估预测更新，参数有界"
+      }
+    ],
+    "warnings": [
+      "披露持仓仅覆盖基金净值的 37.0%，不代表完整组合。",
+      "可报价持仓覆盖率低，预测已显著降权。",
+      "QDII 净值与境外市场/汇率存在时差，上午行情覆盖有限。"
+    ]
+  },
+  {
+    "predictionKey": "cn-017641:2026-12-24:cn-baseline-v1",
+    "fundId": "cn-017641",
+    "predictionDate": "2026-12-24",
+    "targetTradeDate": "2026-12-24",
+    "predictedReturn": 0.0014621831471806413,
+    "direction": "up",
+    "confidence": 0.1819860720502055,
+    "featureTimestamp": "2026-12-24T10:30:00+08:00",
+    "holdingsReportDate": "2026-09-30",
+    "featureCoverage": 0,
+    "modelVersion": "cn-baseline-v1",
+    "modelStatus": "calibrated",
+    "sampleCount": 303,
+    "dataQuality": "unavailable",
+    "contributions": [
+      {
+        "feature": "disclosed-holdings",
+        "value": 0,
+        "contribution": 0,
+        "note": "已披露持仓权重内归一，并按可报价覆盖率折扣"
+      },
+      {
+        "feature": "nav-momentum",
+        "value": 0.010709017690718924,
+        "contribution": 0.002141803538143785,
+        "note": "仅使用预测日前已经披露的最近净值"
+      },
+      {
+        "feature": "online-bias",
+        "value": -0.0010677172144849523,
+        "contribution": -0.0010677172144849523,
         "note": "仅由历史已评估预测更新，参数有界"
       }
     ],
@@ -7682,6 +7843,47 @@
     ]
   },
   {
+    "predictionKey": "cn-018736:2026-12-24:cn-baseline-v1",
+    "fundId": "cn-018736",
+    "predictionDate": "2026-12-24",
+    "targetTradeDate": "2026-12-24",
+    "predictedReturn": -0.0017006928985690234,
+    "direction": "down",
+    "confidence": 0.20538918697014755,
+    "featureTimestamp": "2026-12-24T10:30:00+08:00",
+    "holdingsReportDate": "2026-09-30",
+    "featureCoverage": 0,
+    "modelVersion": "cn-baseline-v1",
+    "modelStatus": "calibrated",
+    "sampleCount": 303,
+    "dataQuality": "unavailable",
+    "contributions": [
+      {
+        "feature": "disclosed-holdings",
+        "value": 0,
+        "contribution": 0,
+        "note": "已披露持仓权重内归一，并按可报价覆盖率折扣"
+      },
+      {
+        "feature": "nav-momentum",
+        "value": -0.0009078646085958874,
+        "contribution": -0.0001815729217191775,
+        "note": "仅使用预测日前已经披露的最近净值"
+      },
+      {
+        "feature": "online-bias",
+        "value": -0.0010677172144849523,
+        "contribution": -0.0010677172144849523,
+        "note": "仅由历史已评估预测更新，参数有界"
+      }
+    ],
+    "warnings": [
+      "披露持仓仅覆盖基金净值的 17.9%，不代表完整组合。",
+      "可报价持仓覆盖率低，预测已显著降权。",
+      "债券与场外资产缺少可靠上午行情，预测可信度较低。"
+    ]
+  },
+  {
     "predictionKey": "cn-018993:2026-10-08:cn-baseline-v1",
     "fundId": "cn-018993",
     "predictionDate": "2026-10-08",
@@ -9196,6 +9398,46 @@
         "feature": "online-bias",
         "value": -0.0013948509904642744,
         "contribution": -0.0013948509904642744,
+        "note": "仅由历史已评估预测更新，参数有界"
+      }
+    ],
+    "warnings": [
+      "披露持仓仅覆盖基金净值的 53.1%，不代表完整组合。",
+      "可报价持仓覆盖率低，预测已显著降权。"
+    ]
+  },
+  {
+    "predictionKey": "cn-018993:2026-12-24:cn-baseline-v1",
+    "fundId": "cn-018993",
+    "predictionDate": "2026-12-24",
+    "targetTradeDate": "2026-12-24",
+    "predictedReturn": -0.00404838093917197,
+    "direction": "down",
+    "confidence": 0.1488817288089308,
+    "featureTimestamp": "2026-12-24T10:30:00+08:00",
+    "holdingsReportDate": "2026-09-30",
+    "featureCoverage": 0,
+    "modelVersion": "cn-baseline-v1",
+    "modelStatus": "calibrated",
+    "sampleCount": 303,
+    "dataQuality": "unavailable",
+    "contributions": [
+      {
+        "feature": "disclosed-holdings",
+        "value": 0,
+        "contribution": 0,
+        "note": "已披露持仓权重内归一，并按可报价覆盖率折扣"
+      },
+      {
+        "feature": "nav-momentum",
+        "value": -0.009530654515220015,
+        "contribution": -0.001906130903044003,
+        "note": "仅使用预测日前已经披露的最近净值"
+      },
+      {
+        "feature": "online-bias",
+        "value": -0.0010677172144849523,
+        "contribution": -0.0010677172144849523,
         "note": "仅由历史已评估预测更新，参数有界"
       }
     ],
@@ -10766,6 +11008,47 @@
     ]
   },
   {
+    "predictionKey": "cn-025852:2026-12-24:cn-baseline-v1",
+    "fundId": "cn-025852",
+    "predictionDate": "2026-12-24",
+    "targetTradeDate": "2026-12-24",
+    "predictedReturn": -0.00036788307691600883,
+    "direction": "flat",
+    "confidence": 0.19580631840538984,
+    "featureTimestamp": "2026-12-24T10:30:00+08:00",
+    "holdingsReportDate": "2026-09-30",
+    "featureCoverage": 0,
+    "modelVersion": "cn-baseline-v1",
+    "modelStatus": "calibrated",
+    "sampleCount": 303,
+    "dataQuality": "unavailable",
+    "contributions": [
+      {
+        "feature": "disclosed-holdings",
+        "value": 0,
+        "contribution": 0,
+        "note": "已披露持仓权重内归一，并按可报价覆盖率折扣"
+      },
+      {
+        "feature": "nav-momentum",
+        "value": 0.003987393568315701,
+        "contribution": 0.0007974787136631402,
+        "note": "仅使用预测日前已经披露的最近净值"
+      },
+      {
+        "feature": "online-bias",
+        "value": -0.0010677172144849523,
+        "contribution": -0.0010677172144849523,
+        "note": "仅由历史已评估预测更新，参数有界"
+      }
+    ],
+    "warnings": [
+      "披露持仓仅覆盖基金净值的 44.8%，不代表完整组合。",
+      "可报价持仓覆盖率低，预测已显著降权。",
+      "QDII 净值与境外市场/汇率存在时差，上午行情覆盖有限。"
+    ]
+  },
+  {
     "predictionKey": "cn-161723:2026-10-08:cn-baseline-v1",
     "fundId": "cn-161723",
     "predictionDate": "2026-10-08",
@@ -12280,6 +12563,46 @@
         "feature": "online-bias",
         "value": -0.0013948509904642744,
         "contribution": -0.0013948509904642744,
+        "note": "仅由历史已评估预测更新，参数有界"
+      }
+    ],
+    "warnings": [
+      "披露持仓仅覆盖基金净值的 64.0%，不代表完整组合。",
+      "可报价持仓覆盖率低，预测已显著降权。"
+    ]
+  },
+  {
+    "predictionKey": "cn-161723:2026-12-24:cn-baseline-v1",
+    "fundId": "cn-161723",
+    "predictionDate": "2026-12-24",
+    "targetTradeDate": "2026-12-24",
+    "predictedReturn": -0.00032569826186513176,
+    "direction": "flat",
+    "confidence": 0.1930088620070341,
+    "featureTimestamp": "2026-12-24T10:30:00+08:00",
+    "holdingsReportDate": "2026-09-30",
+    "featureCoverage": 0,
+    "modelVersion": "cn-baseline-v1",
+    "modelStatus": "calibrated",
+    "sampleCount": 303,
+    "dataQuality": "unavailable",
+    "contributions": [
+      {
+        "feature": "disclosed-holdings",
+        "value": 0,
+        "contribution": 0,
+        "note": "已披露持仓权重内归一，并按可报价覆盖率折扣"
+      },
+      {
+        "feature": "nav-momentum",
+        "value": 0.004142333573607071,
+        "contribution": 0.0008284667147214144,
+        "note": "仅使用预测日前已经披露的最近净值"
+      },
+      {
+        "feature": "online-bias",
+        "value": -0.0010677172144849523,
+        "contribution": -0.0010677172144849523,
         "note": "仅由历史已评估预测更新，参数有界"
       }
     ],
