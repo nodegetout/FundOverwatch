@@ -514,5 +514,11 @@
     "date": "2026-12-24",
     "phase": "morning",
     "completedAt": "2026-12-24T10:30:00+08:00"
+  },
+  {
+    "runKey": "2026-12-25:morning:cn-loop-v1",
+    "date": "2026-12-25",
+    "phase": "morning",
+    "completedAt": "2026-12-25T10:30:00+08:00"
   }
 ]
