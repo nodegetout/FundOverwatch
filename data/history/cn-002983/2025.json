@@ -1,56 +1,6 @@
 [
   {
     "fundId": "cn-002983",
-    "date": "2025-12-01",
-    "nav": 1.601,
-    "price": null,
-    "benchmarkPrice": null,
-    "currency": "CNY",
-    "valuation": "final",
-    "quality": {
-      "status": "stale",
-      "source": "eastmoney-fund-v2",
-      "dataMode": "real",
-      "isSimulated": false,
-      "collectedAt": "2026-12-25T10:30:00+08:00",
-      "warnings": [
-        "日终单位净值，不是盘中估值或交易价格。",
-        "最近已公布净值日期为 2026-12-24。",
-        "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
-      ],
-      "missingFields": [
-        "price",
-        "benchmarkPrice"
-      ]
-    }
-  },
-  {
-    "fundId": "cn-002983",
-    "date": "2025-12-02",
-    "nav": 1.5928,
-    "price": null,
-    "benchmarkPrice": null,
-    "currency": "CNY",
-    "valuation": "final",
-    "quality": {
-      "status": "stale",
-      "source": "eastmoney-fund-v2",
-      "dataMode": "real",
-      "isSimulated": false,
-      "collectedAt": "2026-12-25T10:30:00+08:00",
-      "warnings": [
-        "日终单位净值，不是盘中估值或交易价格。",
-        "最近已公布净值日期为 2026-12-24。",
-        "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
-      ],
-      "missingFields": [
-        "price",
-        "benchmarkPrice"
-      ]
-    }
-  },
-  {
-    "fundId": "cn-002983",
     "date": "2025-12-03",
     "nav": 1.5799,
     "price": null,
@@ -58,14 +8,13 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "stale",
+      "status": "partial",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-25T10:30:00+08:00",
+      "collectedAt": "2026-12-28T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。",
-        "最近已公布净值日期为 2026-12-24。",
         "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
       ],
       "missingFields": [
@@ -83,14 +32,13 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "stale",
+      "status": "partial",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-25T10:30:00+08:00",
+      "collectedAt": "2026-12-28T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。",
-        "最近已公布净值日期为 2026-12-24。",
         "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
       ],
       "missingFields": [
@@ -108,14 +56,13 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "stale",
+      "status": "partial",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-25T10:30:00+08:00",
+      "collectedAt": "2026-12-28T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。",
-        "最近已公布净值日期为 2026-12-24。",
         "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
       ],
       "missingFields": [
@@ -133,14 +80,13 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "stale",
+      "status": "partial",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-25T10:30:00+08:00",
+      "collectedAt": "2026-12-28T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。",
-        "最近已公布净值日期为 2026-12-24。",
         "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
       ],
       "missingFields": [
@@ -158,14 +104,13 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "stale",
+      "status": "partial",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-25T10:30:00+08:00",
+      "collectedAt": "2026-12-28T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。",
-        "最近已公布净值日期为 2026-12-24。",
         "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
       ],
       "missingFields": [
@@ -183,14 +128,13 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "stale",
+      "status": "partial",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-25T10:30:00+08:00",
+      "collectedAt": "2026-12-28T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。",
-        "最近已公布净值日期为 2026-12-24。",
         "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
       ],
       "missingFields": [
@@ -208,14 +152,13 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "stale",
+      "status": "partial",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-25T10:30:00+08:00",
+      "collectedAt": "2026-12-28T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。",
-        "最近已公布净值日期为 2026-12-24。",
         "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
       ],
       "missingFields": [
@@ -233,14 +176,13 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "stale",
+      "status": "partial",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-25T10:30:00+08:00",
+      "collectedAt": "2026-12-28T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。",
-        "最近已公布净值日期为 2026-12-24。",
         "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
       ],
       "missingFields": [
@@ -258,14 +200,13 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "stale",
+      "status": "partial",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-25T10:30:00+08:00",
+      "collectedAt": "2026-12-28T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。",
-        "最近已公布净值日期为 2026-12-24。",
         "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
       ],
       "missingFields": [
@@ -283,14 +224,13 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "stale",
+      "status": "partial",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-25T10:30:00+08:00",
+      "collectedAt": "2026-12-28T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。",
-        "最近已公布净值日期为 2026-12-24。",
         "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
       ],
       "missingFields": [
@@ -308,14 +248,13 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "stale",
+      "status": "partial",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-25T10:30:00+08:00",
+      "collectedAt": "2026-12-28T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。",
-        "最近已公布净值日期为 2026-12-24。",
         "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
       ],
       "missingFields": [
@@ -333,14 +272,13 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "stale",
+      "status": "partial",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-25T10:30:00+08:00",
+      "collectedAt": "2026-12-28T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。",
-        "最近已公布净值日期为 2026-12-24。",
         "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
       ],
       "missingFields": [
@@ -358,14 +296,13 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "stale",
+      "status": "partial",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-25T10:30:00+08:00",
+      "collectedAt": "2026-12-28T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。",
-        "最近已公布净值日期为 2026-12-24。",
         "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
       ],
       "missingFields": [
@@ -383,14 +320,13 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "stale",
+      "status": "partial",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-25T10:30:00+08:00",
+      "collectedAt": "2026-12-28T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。",
-        "最近已公布净值日期为 2026-12-24。",
         "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
       ],
       "missingFields": [
@@ -408,14 +344,13 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "stale",
+      "status": "partial",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-25T10:30:00+08:00",
+      "collectedAt": "2026-12-28T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。",
-        "最近已公布净值日期为 2026-12-24。",
         "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
       ],
       "missingFields": [
@@ -433,14 +368,13 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "stale",
+      "status": "partial",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-25T10:30:00+08:00",
+      "collectedAt": "2026-12-28T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。",
-        "最近已公布净值日期为 2026-12-24。",
         "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
       ],
       "missingFields": [
@@ -458,14 +392,13 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "stale",
+      "status": "partial",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-25T10:30:00+08:00",
+      "collectedAt": "2026-12-28T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。",
-        "最近已公布净值日期为 2026-12-24。",
         "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
       ],
       "missingFields": [
@@ -483,14 +416,13 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "stale",
+      "status": "partial",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-25T10:30:00+08:00",
+      "collectedAt": "2026-12-28T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。",
-        "最近已公布净值日期为 2026-12-24。",
         "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
       ],
       "missingFields": [
@@ -508,14 +440,13 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "stale",
+      "status": "partial",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-25T10:30:00+08:00",
+      "collectedAt": "2026-12-28T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。",
-        "最近已公布净值日期为 2026-12-24。",
         "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
       ],
       "missingFields": [
@@ -533,14 +464,13 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "stale",
+      "status": "partial",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-25T10:30:00+08:00",
+      "collectedAt": "2026-12-28T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。",
-        "最近已公布净值日期为 2026-12-24。",
         "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
       ],
       "missingFields": [
@@ -558,14 +488,13 @@
     "currency": "CNY",
     "valuation": "final",
     "quality": {
-      "status": "stale",
+      "status": "partial",
       "source": "eastmoney-fund-v2",
       "dataMode": "real",
       "isSimulated": false,
-      "collectedAt": "2026-12-25T10:30:00+08:00",
+      "collectedAt": "2026-12-28T22:30:00+08:00",
       "warnings": [
         "日终单位净值，不是盘中估值或交易价格。",
-        "最近已公布净值日期为 2026-12-24。",
         "数据源名称为“长信国防军工量化混合A”，展示名称按项目基金清单维护。"
       ],
       "missingFields": [
