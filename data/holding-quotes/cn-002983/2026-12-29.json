@@ -1,0 +1,86 @@
+{
+  "fundId": "cn-002983",
+  "collectedAt": "2026-12-29T10:30:00+08:00",
+  "quotes": [
+    {
+      "assetKey": "stock:000738",
+      "status": "available",
+      "dayChange": -0.0072,
+      "asOf": "2026-12-29T02:47:45.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": []
+    },
+    {
+      "assetKey": "stock:000801",
+      "status": "available",
+      "dayChange": 0.0095,
+      "asOf": "2026-12-29T02:47:45.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": []
+    },
+    {
+      "assetKey": "stock:002025",
+      "status": "available",
+      "dayChange": 0.0082,
+      "asOf": "2026-12-29T02:47:45.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": []
+    },
+    {
+      "assetKey": "stock:300855",
+      "status": "available",
+      "dayChange": -0.006,
+      "asOf": "2026-12-29T02:47:42.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": []
+    },
+    {
+      "assetKey": "stock:301571",
+      "status": "available",
+      "dayChange": 0.0154,
+      "asOf": "2026-12-29T02:47:45.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": []
+    },
+    {
+      "assetKey": "stock:603268",
+      "status": "available",
+      "dayChange": -0.0056,
+      "asOf": "2026-12-29T02:47:44.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": []
+    },
+    {
+      "assetKey": "stock:605123",
+      "status": "available",
+      "dayChange": 0.039,
+      "asOf": "2026-12-29T02:47:47.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": []
+    },
+    {
+      "assetKey": "stock:688002",
+      "status": "available",
+      "dayChange": 0.0147,
+      "asOf": "2026-12-29T02:47:46.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": []
+    },
+    {
+      "assetKey": "stock:688231",
+      "status": "available",
+      "dayChange": 0.0109,
+      "asOf": "2026-12-29T02:47:43.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": []
+    },
+    {
+      "assetKey": "stock:688239",
+      "status": "available",
+      "dayChange": 0.0047,
+      "asOf": "2026-12-29T02:47:43.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": []
+    }
+  ]
+}

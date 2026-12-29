@@ -1,0 +1,106 @@
+{
+  "fundId": "cn-017641",
+  "collectedAt": "2026-12-29T10:30:00+08:00",
+  "quotes": [
+    {
+      "assetKey": "stock:AAPL",
+      "status": "unavailable",
+      "dayChange": null,
+      "asOf": null,
+      "source": "eastmoney-push2-v1",
+      "warnings": [
+        "Eastmoney request failed after 3 attempts"
+      ]
+    },
+    {
+      "assetKey": "stock:AMZN",
+      "status": "unavailable",
+      "dayChange": null,
+      "asOf": null,
+      "source": "eastmoney-push2-v1",
+      "warnings": [
+        "Eastmoney request failed after 3 attempts"
+      ]
+    },
+    {
+      "assetKey": "stock:AVGO",
+      "status": "stale",
+      "dayChange": 0.0144,
+      "asOf": "2026-12-28T21:00:00.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": [
+        "最新可用行情时间为 2026-12-28T21:00:00.000Z。"
+      ]
+    },
+    {
+      "assetKey": "stock:GOOG",
+      "status": "stale",
+      "dayChange": -0.0119,
+      "asOf": "2026-12-28T21:00:00.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": [
+        "最新可用行情时间为 2026-12-28T21:00:00.000Z。"
+      ]
+    },
+    {
+      "assetKey": "stock:GOOGL",
+      "status": "stale",
+      "dayChange": -0.0094,
+      "asOf": "2026-12-28T21:00:00.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": [
+        "最新可用行情时间为 2026-12-28T21:00:00.000Z。"
+      ]
+    },
+    {
+      "assetKey": "stock:META",
+      "status": "stale",
+      "dayChange": -0.0106,
+      "asOf": "2026-12-28T21:00:00.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": [
+        "最新可用行情时间为 2026-12-28T21:00:00.000Z。"
+      ]
+    },
+    {
+      "assetKey": "stock:MSFT",
+      "status": "stale",
+      "dayChange": -0.0062,
+      "asOf": "2026-12-28T21:00:00.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": [
+        "最新可用行情时间为 2026-12-28T21:00:00.000Z。"
+      ]
+    },
+    {
+      "assetKey": "stock:MU",
+      "status": "stale",
+      "dayChange": -0.0181,
+      "asOf": "2026-12-28T21:00:00.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": [
+        "最新可用行情时间为 2026-12-28T21:00:00.000Z。"
+      ]
+    },
+    {
+      "assetKey": "stock:NVDA",
+      "status": "stale",
+      "dayChange": 0.0001,
+      "asOf": "2026-12-28T21:00:00.000Z",
+      "source": "eastmoney-push2-v1",
+      "warnings": [
+        "最新可用行情时间为 2026-12-28T21:00:00.000Z。"
+      ]
+    },
+    {
+      "assetKey": "stock:TSLA",
+      "status": "unavailable",
+      "dayChange": null,
+      "asOf": null,
+      "source": "eastmoney-push2-v1",
+      "warnings": [
+        "Eastmoney request failed after 3 attempts"
+      ]
+    }
+  ]
+}
